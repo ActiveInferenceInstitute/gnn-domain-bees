@@ -1,8 +1,8 @@
 # Developer guide
 
-[Project entry](../README.md) · [Handoff](HANDOFF.md) · [Simulation methods](methods.md) · [Working agreement](../AGENTS.md)
+[Project entry](../README.md) · [Contribute](HANDOFF.md) · [Simulation methods](methods.md) · [Working agreement](../AGENTS.md)
 
-Run both the offline v1 control and the domain tests with `PYTHON=python3.13 sh run.sh` or `PYTHON=python3.12 sh run.sh`. The same suite runs in a locked environment with `uv run --frozen --offline python -m unittest discover -s tests`. It needs no network or sibling checkout.
+Run the offline checks from the root with `PYTHON=python3.15 sh run.sh check` and `PYTHON=python3.14 sh run.sh check`. Git and a POSIX shell are required. The reference path works from this checkout alone. See [the paper](../paper/gnn-domain-bees.pdf) and [the build guide](manuscript/README.md) for the separate rendering prerequisites. The [study descriptions](../studies/synthesis.md) explain the paired comparisons. Use `--sample` to select the dataset independently of the backend. The original control and its fixtures are documented below.
 
 - `src/gnn_swarm_choice/sites.py` validates config-v1 and generates the evaluator-only rating process.
 - `src/gnn_swarm_choice/scouts.py` receives immutable local observations and implements both scout policies.

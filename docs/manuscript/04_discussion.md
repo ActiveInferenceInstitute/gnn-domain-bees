@@ -132,3 +132,53 @@ An empirical test would change the reward at paired feeders and record both atte
 Stress changed the mean gain by -0.3414 (paired SE 0.01625). The complete policy outputs differed in 510 mechanism worlds and 509 stress worlds. The recovery endpoint was mean allocation regret over the first six intervals beginning at turnover. Its proposed-minus-comparator contrast was -1.302 under the mechanism and -0.8258 under stress.
 
 Changing the symmetric beta shape from one half to one changed the predicted probability of a stress win from 0.8617 to 0.8601.
+
+# Prospective replication and sensitivity
+
+We committed each protocol and the executable scoring rules to the public repository before drawing any labels for this replication. We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value. It shares that label and contributes no extra independent observation.
+
+The primary estimate is the mean gain under stress. A positive gain favors the proposed policy in the study’s own units. Write $g_i(s)$ for the signed gain on label $i$ in setting $s$. If $r$ restores a single factor of the stress setting $s$, the paired sensitivity estimate and its Monte Carlo standard error are
+
+$$
+d_i = g_i(r)-g_i(s), \qquad
+\bar d=\frac{1}{n}\sum_i d_i, \qquad
+\mathrm{SE}(\bar d)=\sqrt{\frac{\sum_i(d_i-\bar d)^2}{n(n-1)}}.
+$$ {#eq:pairedrestore}
+
+The effect in [@eq:pairedrestore] measures how the policy comparison changes. A positive value can arise even when both policies deteriorate. Parentheses below give paired standard errors. A tie means equal utility on one label. The last column counts ties on which the full reference outputs differ, including differences in reported probabilities.
+
+## Copied recruitment and physical quorum
+
+Will faster departures restore the value of counting independent inspections when access constrains the quorum? The diagnostic changes `hesitation` from 5 to 3. We measure gain in fraction of swarms with timely quorum at superior site.
+
+| Setting | Gain (SE) | Wins | Ties | Losses | Changed ties |
+|:---|---:|---:|---:|---:|---:|
+| Mechanism | 0.02539 (0.008671) | 53 | 432 | 27 | 0 |
+| Stress | 0.02563 (0.00703) | 65 | 419 | 28 | 0 |
+| Restored | 0.03271 (0.008698) | 65 | 419 | 28 | 0 |
+
+Stress minus mechanism was 0.0002441 (0.004038). Restoration minus stress was 0.00708 (0.002885). The recovery endpoint was mean fraction of the required superior-site quorum missing by the dispatch deadline. Its stress difference, proposed minus baseline, was −0.03345 (0.008668).
+
+In the fresh swarms, both policies often reached the same decision. Reducing hesitation made origin weighting somewhat more valuable. The remaining failures are compatible with poorly timed arrivals even when the site ranking is sound.
+
+**Decision boundary.** With scout times and dispatch held fixed, lowering the quorum changes success exactly when dispatch is correct and peak occupancy reaches the lower threshold but falls short of the higher one.
+
+## Adaptive foraging under patch turnover
+
+Does a higher chance of fresh sampling shorten the loss after a patch change? The diagnostic changes `sampling` from 0.62 to 0.86. We measure gain in nectar units foregone per interval.
+
+| Setting | Gain (SE) | Wins | Ties | Losses | Changed ties |
+|:---|---:|---:|---:|---:|---:|
+| Mechanism | 0.7674 (0.01616) | 494 | 3 | 15 | 3 |
+| Stress | 0.4573 (0.01499) | 455 | 10 | 47 | 10 |
+| Restored | 0.4869 (0.01401) | 464 | 9 | 39 | 8 |
+
+Stress minus mechanism was −0.31 (0.01697). Restoration minus stress was 0.02953 (0.01182). The recovery endpoint was mean allocation regret over the first six intervals beginning at turnover. Its stress difference, proposed minus baseline, was −0.8127 (0.02995).
+
+Restoring sampling recovered only part of the difference between settings. Even frequent observations can mislead when an old patch keeps contributing to a cumulative return. A field comparison would need timestamps for failed visits as well as successful ones.
+
+**Decision boundary.** For one interval, shifting a positive share toward a patch reduces regret exactly when its reward exceeds the other patch’s reward. After a reward reversal the same shift increases regret.
+
+## Limits of the comparison
+
+The two studies use different labels. The three settings within a study reuse labels, and the paired errors preserve this dependence. The restoration changes one parameter at the stressed values of all others. Its effect can differ at another point in the model. The Lean results establish conditional statements. The matching executable checks test their boundaries on constructed examples. Neither step establishes that the assumed data-generating process holds in the field.
