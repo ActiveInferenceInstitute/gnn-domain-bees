@@ -2,7 +2,7 @@ paper:
   title: Social evidence in honeybee nest choice and adaptive foraging
   cover:
     image: docs/manuscript/figures/cover.png
-    alt: Twelve scouts and two candidate sites
+    alt: Paired mean gains with standard errors for Timely quorum and Nectar saved per interval under two alternative settings.
   frontmatter:
   - 00a_plate.md
   - 00b_plate.md
@@ -14,8 +14,8 @@ authors:
   email: daniel@activeinference.institute
   orcid: 0000-0001-6232-9096
 publication:
-  release_status: unreleased
-  doi_status: 10.5281/zenodo.25247832 (reserved)
+  release_status: published
+  doi: 10.5281/zenodo.25247832
 metadata:
   language: en
 manuscript_dir: docs/manuscript
