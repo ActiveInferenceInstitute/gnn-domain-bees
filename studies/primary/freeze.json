@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "packet_mean",
+    "origin_mean"
+  ],
+  "design": "9720c1525faff073f8e0a6c6330be1b2096a44dfdd46a1182690b153c4be1599",
+  "inference": "mean, paired Monte Carlo SE, symmetric beta shapes 0.5 and 1",
+  "metric": "fraction of swarms with timely quorum at superior site",
+  "n": 512,
+  "orientation": "max",
+  "phases": [
+    "mechanism",
+    "stress"
+  ],
+  "plan": "6b512535177254e1938da53ca3e6fb0197d8dff06be13c58069a2b88184ef681",
+  "preregistration": "79725487fac3844b6911a537c2b7b934d272f861eb67aed975ed6c78e86f4191",
+  "primary_contrast": "paired signed gain within mechanism, stress and stress minus mechanism",
+  "recovery": "Mean fraction of the required superior-site quorum missing by the dispatch deadline.",
+  "runner": "ded1b2181f692710e9060d90255d7c506b370e58e3de58149828fdc8a75841a4",
+  "schema": "gnn-independent/v1",
+  "statistics": "d652250bafde0332a35accb65c713adb60a5433232c79d79274dac5a4405e2b8",
+  "study": "01.primary",
+  "validator": "a61fa82829484e745d90d71996bcf9bff148c7e651798f562c0502ff971ccf71"
+}

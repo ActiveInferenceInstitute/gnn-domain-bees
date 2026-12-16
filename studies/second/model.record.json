@@ -1,0 +1,366 @@
+{
+  "compliance": {
+    "errors": [],
+    "valid": true
+  },
+  "compliant": true,
+  "extraction": {
+    "A_matrix": null,
+    "B_matrix": null,
+    "C_vector": null,
+    "D_vector": null,
+    "E_vector": null,
+    "action_variables": [],
+    "adapter_notes": [],
+    "connections": [
+      [
+        "patch_reward",
+        ">",
+        "sentinel_returns"
+      ],
+      [
+        "sentinel_returns",
+        ">",
+        "forager_share"
+      ],
+      [
+        "forager_share",
+        ">",
+        "outcome"
+      ],
+      [
+        "patch_reward",
+        ">",
+        "outcome"
+      ]
+    ],
+    "control_factors": [],
+    "dimension_provenance": {
+      "num_actions": {
+        "source": "default",
+        "value": 3
+      },
+      "num_observations": {
+        "source": "default",
+        "value": 3
+      },
+      "num_states": {
+        "source": "default",
+        "value": 3
+      },
+      "num_timesteps": {
+        "source": "default",
+        "value": null
+      }
+    },
+    "equations": "sentinel_returns=observe(patch_reward)\nforager_share=decide(sentinel_returns)\noutcome=score(patch_reward,forager_share)",
+    "extraction_schema_version": "1.0.0",
+    "gnn_section": "ActInfPOMDP",
+    "gnn_version": "2026.12.12",
+    "initial_parameterization": {
+      "exploration": 0.15,
+      "foragers": 8,
+      "high": 0.83,
+      "low": 0.33,
+      "retention": 0.73,
+      "sampling": 0.86,
+      "ticks": 30,
+      "turnover": 13,
+      "turnover_jitter": 3
+    },
+    "matrices": {},
+    "matrix_provenance": {},
+    "model_annotation": "Does recent nectar evidence improve allocation after the rewarding patch changes? Discount older nectar returns when estimating current patch value. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "model_kind": "discrete",
+    "model_name": "Adaptive foraging under patch turnover",
+    "model_parameters": {},
+    "num_actions": 3,
+    "num_control_factors": 0,
+    "num_observation_modalities": 1,
+    "num_observations": 3,
+    "num_state_factors": 1,
+    "num_states": 3,
+    "num_timesteps": null,
+    "observation_modalities": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "index": 0,
+        "name": "outcome",
+        "role": "factor",
+        "size": 1,
+        "type": "float"
+      }
+    ],
+    "observation_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "type": "float"
+      }
+    ],
+    "ontology_mapping": {
+      "forager_share": "Action",
+      "outcome": "Outcome",
+      "patch_reward": "HiddenState",
+      "sentinel_returns": "Observation"
+    },
+    "passive_model": false,
+    "state_factors": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "index": 1,
+        "name": "sentinel_returns",
+        "role": "factor",
+        "size": 1,
+        "type": "float"
+      }
+    ],
+    "state_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "patch_reward",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "sentinel_returns",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "forager_share",
+        "type": "float"
+      }
+    ],
+    "time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+  },
+  "extraction_errors": [],
+  "gnn": {
+    "commit": "65363ceda82a1ee5e048e307bef96078de625829",
+    "version": "2026.12.12"
+  },
+  "model": {
+    "annotation": "Does recent nectar evidence improve allocation after the rewarding patch changes? Discount older nectar returns when estimating current patch value. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "connections": [
+      {
+        "sources": [
+          "patch_reward"
+        ],
+        "targets": [
+          "sentinel_returns"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "sentinel_returns"
+        ],
+        "targets": [
+          "forager_share"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "forager_share"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "patch_reward"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      }
+    ],
+    "gnn_section": "ActInfPOMDP",
+    "name": "Adaptive foraging under patch turnover",
+    "ontology": {
+      "forager_share": "Action",
+      "outcome": "Outcome",
+      "patch_reward": "HiddenState",
+      "sentinel_returns": "Observation"
+    },
+    "parameters": [
+      {
+        "name": "ticks",
+        "section": "InitialParameterization",
+        "value": 30
+      },
+      {
+        "name": "turnover",
+        "section": "InitialParameterization",
+        "value": 13
+      },
+      {
+        "name": "turnover_jitter",
+        "section": "InitialParameterization",
+        "value": 3
+      },
+      {
+        "name": "high",
+        "section": "InitialParameterization",
+        "value": 0.83
+      },
+      {
+        "name": "low",
+        "section": "InitialParameterization",
+        "value": 0.33
+      },
+      {
+        "name": "foragers",
+        "section": "InitialParameterization",
+        "value": 8
+      },
+      {
+        "name": "sampling",
+        "section": "InitialParameterization",
+        "value": 0.86
+      },
+      {
+        "name": "retention",
+        "section": "InitialParameterization",
+        "value": 0.73
+      },
+      {
+        "name": "exploration",
+        "section": "InitialParameterization",
+        "value": 0.15
+      }
+    ],
+    "section_order": [
+      "GNNSection",
+      "GNNVersionAndFlags",
+      "ModelName",
+      "ModelAnnotation",
+      "StateSpaceBlock",
+      "Connections",
+      "InitialParameterization",
+      "Equations",
+      "Time",
+      "ActInfOntologyAnnotation",
+      "Footer"
+    ],
+    "sections": {
+      "Equations": "sentinel_returns=observe(patch_reward)\nforager_share=decide(sentinel_returns)\noutcome=score(patch_reward,forager_share)",
+      "Footer": "The episode unfolds inside the declared operators. This graph describes the information available at their boundaries.",
+      "Time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+    },
+    "variables": [
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "patch_reward",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "sentinel_returns",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "forager_share",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "var_type": "observation"
+      }
+    ],
+    "version_flags": "GNN v1"
+  },
+  "model_kinds": [
+    "structural"
+  ],
+  "model_kinds_error": null,
+  "ontology_resolution": {
+    "labels": {
+      "Action": {
+        "identifier": "term-action",
+        "ontology_term": "Action",
+        "status": "resolved"
+      },
+      "HiddenState": {
+        "identifier": "term-hidden-state",
+        "ontology_term": "Hidden State",
+        "status": "resolved"
+      },
+      "Observation": {
+        "identifier": "term-observation",
+        "ontology_term": "Observation",
+        "status": "resolved"
+      },
+      "Outcome": {
+        "identifier": null,
+        "ontology_term": null,
+        "status": "not_declared"
+      }
+    },
+    "pin_commit": "ad808b12d51ec990227d52c528f62db36dfd54bc",
+    "problem": null,
+    "release": "v5",
+    "sha256": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+    "verified": true
+  },
+  "parse": {
+    "errors": [],
+    "success": true,
+    "warnings": []
+  },
+  "schema": "gnn-model-record/v1",
+  "source": {
+    "bytes": 1230,
+    "name": "model.gnn.md",
+    "sha256": "sha256:bf6331bbb5c334267a57ab5ae48c44c647494da83d0da8f2f1662e177af0b6d4"
+  },
+  "typecheck": {
+    "errors": [],
+    "valid": true,
+    "warnings": []
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "findings": "Five endorsements had an effective count between one and five, and without physical arrivals they never elected a site.",
+  "fixture_config_sha256": "2ea4f950c9da00b03e20c525917715eaae34a239453d0af3a7e508b711238264",
+  "limits": "A scripted evidence fixture and one simulated seed cannot estimate colony-level error rates or identify how bees interpret dances.",
+  "microcases": {
+    "distinct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fixed_endorsements": 5,
+    "lineages": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 1
+    },
+    "repeated_ids": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "single_site": {
+      "occupancy": {
+        "A": 4,
+        "B": 1
+      },
+      "reached": [
+        "A"
+      ],
+      "status": "decided",
+      "tick": 2,
+      "winner": "A"
+    },
+    "two_sites": {
+      "occupancy": {
+        "A": 4,
+        "B": 4
+      },
+      "reached": [
+        "A",
+        "B"
+      ],
+      "status": "simultaneous",
+      "tick": 2,
+      "winner": null
+    },
+    "zero_arrivals": {
+      "occupancy": {
+        "A": 0,
+        "B": 0
+      },
+      "reached": [],
+      "status": "deadline",
+      "tick": 30,
+      "winner": null
+    }
+  },
+  "model_sha256": "fc6575f11b51e36708219ff39fbed8be58ecc01e8ed690dd39944111ef447128",
+  "panels": [
+    {
+      "caption": "Five reports carry one effective sample if copied and 2.55 if five scouts share two correlated lineages.",
+      "labels": [
+        "One source",
+        "Shared lineage",
+        "Independent"
+      ],
+      "title": "Evidence from five endorsements",
+      "unit": "effective samples",
+      "values": [
+        1.0,
+        2.5510204081632657,
+        5.0
+      ]
+    },
+    {
+      "caption": "In the default replay, site B crossed the four-scout threshold with seven scouts present.",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "title": "Physical presence at terminal tick",
+      "unit": "scouts",
+      "values": [
+        2,
+        7
+      ]
+    },
+    {
+      "caption": "Across the paired seed-17 illustrations, physical quorum occurred between ticks seven and eleven.",
+      "labels": [
+        "Count 0",
+        "Count 0.6",
+        "Local 0",
+        "Local 0.6"
+      ],
+      "title": "Time to physical quorum",
+      "unit": "ticks",
+      "values": [
+        7,
+        9,
+        11,
+        11
+      ]
+    },
+    {
+      "caption": "Local-rule trajectories booked more scout travel in both of these matched-seed illustrations.",
+      "labels": [
+        "Count 0",
+        "Count 0.6",
+        "Local 0",
+        "Local 0.6"
+      ],
+      "title": "Travel booked before decision",
+      "unit": "scout-ticks",
+      "values": [
+        26,
+        28,
+        36,
+        38
+      ]
+    }
+  ],
+  "question": "How does shared error change what a fixed number of scout endorsements tells the swarm?",
+  "runs": [
+    {
+      "actions": {
+        "dance": 3,
+        "visit": 13,
+        "wait": 53
+      },
+      "common_fraction": 0.0,
+      "config_sha256": "6e9d77e98be0f0ebf5dbfb9cccbfc6923365ab928107c437f1a7cf97f7501276",
+      "event_sha256": "41a1a6318d4b2c30a481b78890b2b12239b50e3f47d21357ee4074d0e1b51b21",
+      "label": "Count 0",
+      "outcome": {
+        "occupancy": {
+          "A": 0,
+          "B": 5
+        },
+        "reached": [
+          "B"
+        ],
+        "status": "decided",
+        "tick": 7,
+        "winner": "B"
+      },
+      "policy": "count",
+      "score": {
+        "best_sites": [
+          "B"
+        ],
+        "quality_loss": 0.0,
+        "travel_cost": 1.3,
+        "travel_ticks": 26,
+        "unresolved": false,
+        "wrong_site": false
+      }
+    },
+    {
+      "actions": {
+        "dance": 3,
+        "visit": 14,
+        "wait": 68
+      },
+      "common_fraction": 0.6,
+      "config_sha256": "2ea4f950c9da00b03e20c525917715eaae34a239453d0af3a7e508b711238264",
+      "event_sha256": "38040c20ee7c2a55041d5f3fb35d3836247b665cd4c447faa5c5ac7638612e55",
+      "label": "Count 0.6",
+      "outcome": {
+        "occupancy": {
+          "A": 0,
+          "B": 5
+        },
+        "reached": [
+          "B"
+        ],
+        "status": "decided",
+        "tick": 9,
+        "winner": "B"
+      },
+      "policy": "count",
+      "score": {
+        "best_sites": [
+          "B"
+        ],
+        "quality_loss": 0.0,
+        "travel_cost": 1.4000000000000001,
+        "travel_ticks": 28,
+        "unresolved": false,
+        "wrong_site": false
+      }
+    },
+    {
+      "actions": {
+        "dance": 4,
+        "visit": 18,
+        "wait": 77
+      },
+      "common_fraction": 0.0,
+      "config_sha256": "6e9d77e98be0f0ebf5dbfb9cccbfc6923365ab928107c437f1a7cf97f7501276",
+      "event_sha256": "2d447b0476b3791039ccd7bfeb7bc39abd6ccd20cfca07c556b7b11ab41b7111",
+      "label": "Local 0",
+      "outcome": {
+        "occupancy": {
+          "A": 1,
+          "B": 7
+        },
+        "reached": [
+          "B"
+        ],
+        "status": "decided",
+        "tick": 11,
+        "winner": "B"
+      },
+      "policy": "local",
+      "score": {
+        "best_sites": [
+          "B"
+        ],
+        "quality_loss": 0.0,
+        "travel_cost": 1.8,
+        "travel_ticks": 36,
+        "unresolved": false,
+        "wrong_site": false
+      }
+    },
+    {
+      "actions": {
+        "dance": 2,
+        "visit": 19,
+        "wait": 77
+      },
+      "common_fraction": 0.6,
+      "config_sha256": "2ea4f950c9da00b03e20c525917715eaae34a239453d0af3a7e508b711238264",
+      "event_sha256": "7b062b21ce3ef12c91ab6b4b853e78de0171c29b32d57ef01bdaa26039fc1c29",
+      "label": "Local 0.6",
+      "outcome": {
+        "occupancy": {
+          "A": 2,
+          "B": 7
+        },
+        "reached": [
+          "B"
+        ],
+        "status": "decided",
+        "tick": 11,
+        "winner": "B"
+      },
+      "policy": "local",
+      "score": {
+        "best_sites": [
+          "B"
+        ],
+        "quality_loss": 0.0,
+        "travel_cost": 1.9000000000000001,
+        "travel_ticks": 38,
+        "unresolved": false,
+        "wrong_site": false
+      }
+    }
+  ],
+  "seed": 17,
+  "short": "Correlated Scout Assessments",
+  "title": "From Recruitment to Quorum Under Correlated Scout Assessments"
+}

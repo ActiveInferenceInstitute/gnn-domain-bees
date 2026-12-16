@@ -1,0 +1,3 @@
+# Abstract
+
+Recruitment can amplify an old observation or convey a new one. We model how repeated dances affect a quorum and how quickly a foraging allocation should respond to a change of nectar source. We generated 512 new synthetic worlds per study and replayed each label under the specified mechanism and a stress condition. The estimated gain in successful quorum fraction was 0.04102 (paired standard error 0.008211). The estimated gain in nectar loss per interval was 0.7893 (paired standard error 0.01591). Deduplication changed the quorum outcome in a minority of worlds. Rapid forgetting remained beneficial under turnover, although missed returns reduced its advantage. These contrasts concern the specified simulation laws. Earlier controls are retained separately.

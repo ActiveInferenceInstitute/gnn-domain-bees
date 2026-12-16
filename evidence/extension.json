@@ -1,0 +1,5172 @@
+{
+  "cells": {
+    "2:B far": {
+      "contrasts": {
+        "better": {
+          "mean": 0.03125,
+          "se": 0.03125
+        },
+        "tick": {
+          "mean": 0.03125,
+          "se": 0.03125
+        },
+        "travel": {
+          "mean": -0.125,
+          "se": 0.6409261192388562
+        },
+        "unresolved": {
+          "mean": 0,
+          "se": 0.0
+        }
+      },
+      "quorum": 2,
+      "travel": [
+        2,
+        4
+      ],
+      "worlds": [
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "seed": 256
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 16,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 16,
+            "unresolved": 0
+          },
+          "seed": 257
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 26,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 26,
+            "unresolved": 0
+          },
+          "seed": 258
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 30,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 38,
+            "unresolved": 0
+          },
+          "seed": 259
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 8,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 8,
+            "unresolved": 0
+          },
+          "seed": 260
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 24,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 24,
+            "unresolved": 0
+          },
+          "seed": 261
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 28,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 28,
+            "unresolved": 0
+          },
+          "seed": 262
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 54,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 54,
+            "unresolved": 0
+          },
+          "seed": 263
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 28,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 28,
+            "unresolved": 0
+          },
+          "seed": 264
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 10,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 10,
+            "unresolved": 0
+          },
+          "seed": 265
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 46,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 28,
+            "unresolved": 0
+          },
+          "seed": 266
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 6,
+            "travel": 22,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 6,
+            "travel": 22,
+            "unresolved": 0
+          },
+          "seed": 267
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 22,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 22,
+            "unresolved": 0
+          },
+          "seed": 268
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 16,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 16,
+            "unresolved": 0
+          },
+          "seed": 269
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "seed": 270
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 8,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 8,
+            "unresolved": 0
+          },
+          "seed": 271
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 20,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 20,
+            "unresolved": 0
+          },
+          "seed": 272
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 22,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 22,
+            "unresolved": 0
+          },
+          "seed": 273
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 22,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 22,
+            "unresolved": 0
+          },
+          "seed": 274
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 8,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 8,
+            "unresolved": 0
+          },
+          "seed": 275
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 16,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 20,
+            "unresolved": 0
+          },
+          "seed": 276
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "seed": 277
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 14,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 14,
+            "unresolved": 0
+          },
+          "seed": 278
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 8,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 8,
+            "unresolved": 0
+          },
+          "seed": 279
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "seed": 280
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "seed": 281
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 30,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 30,
+            "unresolved": 0
+          },
+          "seed": 282
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "seed": 283
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 16,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 16,
+            "unresolved": 0
+          },
+          "seed": 284
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 26,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 28,
+            "unresolved": 0
+          },
+          "seed": 285
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "seed": 286
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 10,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 10,
+            "unresolved": 0
+          },
+          "seed": 287
+        }
+      ]
+    },
+    "2:B near": {
+      "contrasts": {
+        "better": {
+          "mean": -0.0625,
+          "se": 0.04347552147751577
+        },
+        "tick": {
+          "mean": 0.0625,
+          "se": 0.04347552147751577
+        },
+        "travel": {
+          "mean": -0.0625,
+          "se": 0.5349432815879914
+        },
+        "unresolved": {
+          "mean": -0.03125,
+          "se": 0.05470549819038361
+        }
+      },
+      "quorum": 2,
+      "travel": [
+        4,
+        2
+      ],
+      "worlds": [
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 4,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 4,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "seed": 256
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 14,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 14,
+            "unresolved": 0
+          },
+          "seed": 257
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 14,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 14,
+            "unresolved": 0
+          },
+          "seed": 258
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 28,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 30,
+            "unresolved": 0
+          },
+          "seed": 259
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 14,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 14,
+            "unresolved": 0
+          },
+          "seed": 260
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "seed": 261
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 22,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 22,
+            "unresolved": 0
+          },
+          "seed": 262
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 26,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 26,
+            "unresolved": 0
+          },
+          "seed": 263
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 28,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 28,
+            "unresolved": 0
+          },
+          "seed": 264
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 22,
+            "unresolved": 0
+          },
+          "seed": 265
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 8,
+            "travel": 28,
+            "unresolved": 1
+          },
+          "seed": 266
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "seed": 267
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "seed": 268
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 14,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 14,
+            "unresolved": 0
+          },
+          "seed": 269
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "seed": 270
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 16,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 20,
+            "unresolved": 0
+          },
+          "seed": 271
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 26,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 26,
+            "unresolved": 0
+          },
+          "seed": 272
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "seed": 273
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 10,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 10,
+            "unresolved": 0
+          },
+          "seed": 274
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 16,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 20,
+            "unresolved": 0
+          },
+          "seed": 275
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 8,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 8,
+            "unresolved": 0
+          },
+          "seed": 276
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "seed": 277
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 24,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 28,
+            "unresolved": 0
+          },
+          "seed": 278
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 10,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 10,
+            "unresolved": 0
+          },
+          "seed": 279
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 26,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 26,
+            "unresolved": 0
+          },
+          "seed": 280
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "seed": 281
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 30,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 30,
+            "unresolved": 0
+          },
+          "seed": 282
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "seed": 283
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 8,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 3,
+            "travel": 8,
+            "unresolved": 0
+          },
+          "seed": 284
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 10,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 5,
+            "travel": 14,
+            "unresolved": 0
+          },
+          "seed": 285
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 22,
+            "unresolved": 0
+          },
+          "seed": 286
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 6,
+            "travel": 26,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 6,
+            "travel": 22,
+            "unresolved": 0
+          },
+          "seed": 287
+        }
+      ]
+    },
+    "2:Equal": {
+      "contrasts": {
+        "better": {
+          "mean": 0,
+          "se": 0.04490132550669372
+        },
+        "tick": {
+          "mean": 0,
+          "se": 0.0
+        },
+        "travel": {
+          "mean": -0.5625,
+          "se": 0.6521328221627366
+        },
+        "unresolved": {
+          "mean": 0.03125,
+          "se": 0.03125
+        }
+      },
+      "quorum": 2,
+      "travel": [
+        3,
+        3
+      ],
+      "worlds": [
+        {
+          "count": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 5,
+            "travel": 21,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 5,
+            "travel": 21,
+            "unresolved": 1
+          },
+          "seed": 256
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 1
+          },
+          "seed": 257
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 6,
+            "travel": 21,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 6,
+            "travel": 21,
+            "unresolved": 0
+          },
+          "seed": 258
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "seed": 259
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "seed": 260
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 4,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 4,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "seed": 261
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 27,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 27,
+            "unresolved": 0
+          },
+          "seed": 262
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "seed": 263
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 8,
+            "travel": 30,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 8,
+            "travel": 30,
+            "unresolved": 1
+          },
+          "seed": 264
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "seed": 265
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 8,
+            "travel": 27,
+            "unresolved": 1
+          },
+          "seed": 266
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 36,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 27,
+            "unresolved": 0
+          },
+          "seed": 267
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 0
+          },
+          "seed": 268
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 4,
+            "travel": 18,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 4,
+            "travel": 18,
+            "unresolved": 1
+          },
+          "seed": 269
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 1
+          },
+          "seed": 270
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 0
+          },
+          "seed": 271
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 6,
+            "travel": 24,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 6,
+            "travel": 24,
+            "unresolved": 0
+          },
+          "seed": 272
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 6,
+            "travel": 21,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 6,
+            "travel": 21,
+            "unresolved": 1
+          },
+          "seed": 273
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 0
+          },
+          "seed": 274
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 0
+          },
+          "seed": 275
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 4,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 4,
+            "travel": 12,
+            "unresolved": 0
+          },
+          "seed": 276
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 1
+          },
+          "seed": 277
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 21,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 21,
+            "unresolved": 0
+          },
+          "seed": 278
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 9,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 9,
+            "unresolved": 0
+          },
+          "seed": 279
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 0
+          },
+          "seed": 280
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 6,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 6,
+            "travel": 21,
+            "unresolved": 0
+          },
+          "seed": 281
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 8,
+            "travel": 33,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 8,
+            "travel": 33,
+            "unresolved": 1
+          },
+          "seed": 282
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 4,
+            "travel": 15,
+            "unresolved": 1
+          },
+          "seed": 283
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 4,
+            "travel": 9,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 4,
+            "travel": 9,
+            "unresolved": 0
+          },
+          "seed": 284
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 6,
+            "travel": 21,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 6,
+            "travel": 24,
+            "unresolved": 0
+          },
+          "seed": 285
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 6,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 6,
+            "travel": 21,
+            "unresolved": 0
+          },
+          "seed": 286
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 15,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 15,
+            "unresolved": 0
+          },
+          "seed": 287
+        }
+      ]
+    },
+    "4:B far": {
+      "contrasts": {
+        "better": {
+          "mean": 0.28125,
+          "se": 0.10272864937896246
+        },
+        "tick": {
+          "mean": 2.71875,
+          "se": 0.48823739722432885
+        },
+        "travel": {
+          "mean": 15,
+          "se": 3.1724621556501282
+        },
+        "unresolved": {
+          "mean": 0,
+          "se": 0.0
+        }
+      },
+      "quorum": 4,
+      "travel": [
+        2,
+        4
+      ],
+      "worlds": [
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 64,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 90,
+            "unresolved": 0
+          },
+          "seed": 256
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 56,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 78,
+            "unresolved": 0
+          },
+          "seed": 257
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 62,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 58,
+            "unresolved": 0
+          },
+          "seed": 258
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 30,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 56,
+            "unresolved": 0
+          },
+          "seed": 259
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 52,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 56,
+            "unresolved": 0
+          },
+          "seed": 260
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 38,
+            "unresolved": 0
+          },
+          "seed": 261
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 74,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 72,
+            "unresolved": 0
+          },
+          "seed": 262
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 54,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 54,
+            "unresolved": 0
+          },
+          "seed": 263
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 13,
+            "travel": 64,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 80,
+            "unresolved": 0
+          },
+          "seed": 264
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 82,
+            "unresolved": 0
+          },
+          "seed": 265
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 58,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 16,
+            "travel": 82,
+            "unresolved": 0
+          },
+          "seed": 266
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 28,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 62,
+            "unresolved": 0
+          },
+          "seed": 267
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 80,
+            "unresolved": 0
+          },
+          "seed": 268
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 70,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 40,
+            "unresolved": 0
+          },
+          "seed": 269
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 56,
+            "unresolved": 0
+          },
+          "seed": 270
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 62,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 78,
+            "unresolved": 0
+          },
+          "seed": 271
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 44,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 44,
+            "unresolved": 0
+          },
+          "seed": 272
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 56,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 62,
+            "unresolved": 0
+          },
+          "seed": 273
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 62,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 74,
+            "unresolved": 0
+          },
+          "seed": 274
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 54,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 78,
+            "unresolved": 0
+          },
+          "seed": 275
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "seed": 276
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 68,
+            "unresolved": 0
+          },
+          "seed": 277
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 4,
+            "travel": 18,
+            "unresolved": 0
+          },
+          "seed": 278
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 52,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 54,
+            "unresolved": 0
+          },
+          "seed": 279
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 80,
+            "unresolved": 0
+          },
+          "seed": 280
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 56,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 78,
+            "unresolved": 0
+          },
+          "seed": 281
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 80,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 78,
+            "unresolved": 0
+          },
+          "seed": 282
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 30,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "seed": 283
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 70,
+            "unresolved": 0
+          },
+          "seed": 284
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 64,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 80,
+            "unresolved": 0
+          },
+          "seed": 285
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 74,
+            "unresolved": 0
+          },
+          "seed": 286
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 78,
+            "unresolved": 0
+          },
+          "seed": 287
+        }
+      ]
+    },
+    "4:B near": {
+      "contrasts": {
+        "better": {
+          "mean": -0.0625,
+          "se": 0.04347552147751577
+        },
+        "tick": {
+          "mean": 2.3125,
+          "se": 0.4566654648363433
+        },
+        "travel": {
+          "mean": 8.375,
+          "se": 1.7096441338817059
+        },
+        "unresolved": {
+          "mean": 0,
+          "se": 0.0
+        }
+      },
+      "quorum": 4,
+      "travel": [
+        4,
+        2
+      ],
+      "worlds": [
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 44,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "seed": 256
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 36,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 52,
+            "unresolved": 0
+          },
+          "seed": 257
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 36,
+            "unresolved": 0
+          },
+          "seed": 258
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 28,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 30,
+            "unresolved": 0
+          },
+          "seed": 259
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "seed": 260
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 36,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 10,
+            "travel": 44,
+            "unresolved": 0
+          },
+          "seed": 261
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 50,
+            "unresolved": 0
+          },
+          "seed": 262
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 26,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 26,
+            "unresolved": 0
+          },
+          "seed": 263
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 54,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "seed": 264
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 36,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 10,
+            "travel": 40,
+            "unresolved": 0
+          },
+          "seed": 265
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 52,
+            "unresolved": 0
+          },
+          "seed": 266
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "seed": 267
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 36,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 44,
+            "unresolved": 0
+          },
+          "seed": 268
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 44,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "seed": 269
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 38,
+            "unresolved": 0
+          },
+          "seed": 270
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 56,
+            "unresolved": 0
+          },
+          "seed": 271
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 52,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 56,
+            "unresolved": 0
+          },
+          "seed": 272
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "seed": 273
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 50,
+            "unresolved": 0
+          },
+          "seed": 274
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 36,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 56,
+            "unresolved": 0
+          },
+          "seed": 275
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "seed": 276
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 44,
+            "unresolved": 0
+          },
+          "seed": 277
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 6,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 6,
+            "travel": 30,
+            "unresolved": 0
+          },
+          "seed": 278
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "seed": 279
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 56,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "seed": 280
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 56,
+            "unresolved": 0
+          },
+          "seed": 281
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 52,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 62,
+            "unresolved": 0
+          },
+          "seed": 282
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 38,
+            "unresolved": 0
+          },
+          "seed": 283
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "seed": 284
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 62,
+            "unresolved": 0
+          },
+          "seed": 285
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 44,
+            "unresolved": 0
+          },
+          "seed": 286
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 52,
+            "unresolved": 0
+          },
+          "seed": 287
+        }
+      ]
+    },
+    "4:Equal": {
+      "contrasts": {
+        "better": {
+          "mean": 0.03125,
+          "se": 0.08381497239022509
+        },
+        "tick": {
+          "mean": 1.6875,
+          "se": 0.4588676016090606
+        },
+        "travel": {
+          "mean": 5.34375,
+          "se": 1.950811129376701
+        },
+        "unresolved": {
+          "mean": -0.03125,
+          "se": 0.03125
+        }
+      },
+      "quorum": 4,
+      "travel": [
+        3,
+        3
+      ],
+      "worlds": [
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 54,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 72,
+            "unresolved": 0
+          },
+          "seed": 256
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 51,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "seed": 257
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "seed": 258
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "seed": 259
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "seed": 260
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 39,
+            "unresolved": 0
+          },
+          "seed": 261
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "seed": 262
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "seed": 263
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 69,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "seed": 264
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 75,
+            "unresolved": 0
+          },
+          "seed": 265
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "seed": 266
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 30,
+            "unresolved": 0
+          },
+          "seed": 267
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 54,
+            "unresolved": 0
+          },
+          "seed": 268
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 51,
+            "unresolved": 0
+          },
+          "seed": 269
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "simultaneous",
+            "tick": 10,
+            "travel": 48,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "seed": 270
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 51,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 69,
+            "unresolved": 0
+          },
+          "seed": 271
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "seed": 272
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 51,
+            "unresolved": 0
+          },
+          "seed": 273
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 63,
+            "unresolved": 0
+          },
+          "seed": 274
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 36,
+            "unresolved": 0
+          },
+          "seed": 275
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 10,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "seed": 276
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 10,
+            "travel": 54,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 10,
+            "travel": 54,
+            "unresolved": 0
+          },
+          "seed": 277
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 21,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 5,
+            "travel": 21,
+            "unresolved": 0
+          },
+          "seed": 278
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "seed": 279
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 39,
+            "unresolved": 0
+          },
+          "seed": 280
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "seed": 281
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 69,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 69,
+            "unresolved": 0
+          },
+          "seed": 282
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 51,
+            "unresolved": 0
+          },
+          "seed": 283
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "seed": 284
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 72,
+            "unresolved": 0
+          },
+          "seed": 285
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "seed": 286
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 57,
+            "unresolved": 0
+          },
+          "seed": 287
+        }
+      ]
+    },
+    "6:B far": {
+      "contrasts": {
+        "better": {
+          "mean": 0.3125,
+          "se": 0.08324928557283298
+        },
+        "tick": {
+          "mean": 3.59375,
+          "se": 1.3311250509286034
+        },
+        "travel": {
+          "mean": 22.875,
+          "se": 9.090467135518145
+        },
+        "unresolved": {
+          "mean": 0,
+          "se": 0.06350006350009525
+        }
+      },
+      "quorum": 6,
+      "travel": [
+        2,
+        4
+      ],
+      "worlds": [
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 16,
+            "travel": 94,
+            "unresolved": 0
+          },
+          "seed": 256
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 64,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 78,
+            "unresolved": 0
+          },
+          "seed": 257
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 62,
+            "unresolved": 0
+          },
+          "seed": 258
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 30,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "seed": 259
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "seed": 260
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 86,
+            "unresolved": 0
+          },
+          "seed": 261
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 74,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 72,
+            "unresolved": 0
+          },
+          "seed": 262
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 54,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 54,
+            "unresolved": 0
+          },
+          "seed": 263
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 30,
+            "travel": 168,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "deadline",
+            "tick": 30,
+            "travel": 168,
+            "unresolved": 1
+          },
+          "seed": 264
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 23,
+            "travel": 144,
+            "unresolved": 0
+          },
+          "seed": 265
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 58,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 26,
+            "travel": 152,
+            "unresolved": 0
+          },
+          "seed": 266
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 26,
+            "travel": 160,
+            "unresolved": 0
+          },
+          "seed": 267
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 82,
+            "unresolved": 0
+          },
+          "seed": 268
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 20,
+            "travel": 126,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 84,
+            "unresolved": 0
+          },
+          "seed": 269
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 29,
+            "travel": 186,
+            "unresolved": 0
+          },
+          "seed": 270
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 62,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 78,
+            "unresolved": 0
+          },
+          "seed": 271
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 16,
+            "travel": 88,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 16,
+            "travel": 86,
+            "unresolved": 0
+          },
+          "seed": 272
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 64,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "seed": 273
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 62,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 74,
+            "unresolved": 0
+          },
+          "seed": 274
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 25,
+            "travel": 156,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 25,
+            "travel": 156,
+            "unresolved": 0
+          },
+          "seed": 275
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "seed": 276
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 68,
+            "unresolved": 0
+          },
+          "seed": 277
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "deadline",
+            "tick": 30,
+            "travel": 180,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 29,
+            "travel": 178,
+            "unresolved": 0
+          },
+          "seed": 278
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 52,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 54,
+            "unresolved": 0
+          },
+          "seed": 279
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 8,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "deadline",
+            "tick": 30,
+            "travel": 176,
+            "unresolved": 1
+          },
+          "seed": 280
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 56,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 78,
+            "unresolved": 0
+          },
+          "seed": 281
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 80,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 78,
+            "unresolved": 0
+          },
+          "seed": 282
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 30,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "seed": 283
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 70,
+            "unresolved": 0
+          },
+          "seed": 284
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 21,
+            "travel": 126,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 80,
+            "unresolved": 0
+          },
+          "seed": 285
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "deadline",
+            "tick": 30,
+            "travel": 174,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 16,
+            "travel": 80,
+            "unresolved": 0
+          },
+          "seed": 286
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 78,
+            "unresolved": 0
+          },
+          "seed": 287
+        }
+      ]
+    },
+    "6:B near": {
+      "contrasts": {
+        "better": {
+          "mean": 0,
+          "se": 0.0
+        },
+        "tick": {
+          "mean": 3.6875,
+          "se": 0.9206824914160147
+        },
+        "travel": {
+          "mean": 17.1875,
+          "se": 4.73052831991141
+        },
+        "unresolved": {
+          "mean": 0,
+          "se": 0.0
+        }
+      },
+      "quorum": 6,
+      "travel": [
+        4,
+        2
+      ],
+      "worlds": [
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 44,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "seed": 256
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 38,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 52,
+            "unresolved": 0
+          },
+          "seed": 257
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 40,
+            "unresolved": 0
+          },
+          "seed": 258
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 28,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 30,
+            "unresolved": 0
+          },
+          "seed": 259
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "seed": 260
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 38,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 64,
+            "unresolved": 0
+          },
+          "seed": 261
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 50,
+            "unresolved": 0
+          },
+          "seed": 262
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 26,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 26,
+            "unresolved": 0
+          },
+          "seed": 263
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 20,
+            "travel": 94,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 64,
+            "unresolved": 0
+          },
+          "seed": 264
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 36,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 19,
+            "travel": 90,
+            "unresolved": 0
+          },
+          "seed": 265
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 23,
+            "travel": 110,
+            "unresolved": 0
+          },
+          "seed": 266
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "seed": 267
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 36,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 44,
+            "unresolved": 0
+          },
+          "seed": 268
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 46,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "seed": 269
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 38,
+            "unresolved": 0
+          },
+          "seed": 270
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 40,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 56,
+            "unresolved": 0
+          },
+          "seed": 271
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 56,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 58,
+            "unresolved": 0
+          },
+          "seed": 272
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 38,
+            "unresolved": 0
+          },
+          "seed": 273
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 38,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 50,
+            "unresolved": 0
+          },
+          "seed": 274
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 36,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 23,
+            "travel": 116,
+            "unresolved": 0
+          },
+          "seed": 275
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 38,
+            "unresolved": 0
+          },
+          "seed": 276
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 36,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 44,
+            "unresolved": 0
+          },
+          "seed": 277
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 40,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 24,
+            "travel": 136,
+            "unresolved": 0
+          },
+          "seed": 278
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "seed": 279
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 16,
+            "travel": 84,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "seed": 280
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 58,
+            "unresolved": 0
+          },
+          "seed": 281
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 58,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 18,
+            "travel": 88,
+            "unresolved": 0
+          },
+          "seed": 282
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 40,
+            "unresolved": 0
+          },
+          "seed": 283
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "seed": 284
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 32,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 62,
+            "unresolved": 0
+          },
+          "seed": 285
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 7,
+            "travel": 34,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 12,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "seed": 286
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 8,
+            "travel": 36,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 52,
+            "unresolved": 0
+          },
+          "seed": 287
+        }
+      ]
+    },
+    "6:Equal": {
+      "contrasts": {
+        "better": {
+          "mean": 0.0625,
+          "se": 0.0625
+        },
+        "tick": {
+          "mean": 2.8125,
+          "se": 1.2551807959991903
+        },
+        "travel": {
+          "mean": 14.4375,
+          "se": 7.529503461652187
+        },
+        "unresolved": {
+          "mean": -0.03125,
+          "se": 0.05470549819038361
+        }
+      },
+      "quorum": 6,
+      "travel": [
+        3,
+        3
+      ],
+      "worlds": [
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 10,
+            "travel": 57,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 81,
+            "unresolved": 0
+          },
+          "seed": 256
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 51,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "seed": 257
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 10,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 10,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "seed": 258
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "worse",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 10,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "seed": 259
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "seed": 260
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 69,
+            "unresolved": 0
+          },
+          "seed": 261
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "seed": 262
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "seed": 263
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "deadline",
+            "tick": 30,
+            "travel": 159,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 25,
+            "travel": 138,
+            "unresolved": 0
+          },
+          "seed": 264
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 16,
+            "travel": 84,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 25,
+            "travel": 144,
+            "unresolved": 0
+          },
+          "seed": 265
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 25,
+            "travel": 135,
+            "unresolved": 0
+          },
+          "seed": 266
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 21,
+            "travel": 117,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 20,
+            "travel": 102,
+            "unresolved": 0
+          },
+          "seed": 267
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 21,
+            "travel": 123,
+            "unresolved": 0
+          },
+          "seed": 268
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 21,
+            "travel": 126,
+            "unresolved": 0
+          },
+          "seed": 269
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 21,
+            "travel": 123,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "seed": 270
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 10,
+            "travel": 51,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 69,
+            "unresolved": 0
+          },
+          "seed": 271
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 69,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 69,
+            "unresolved": 0
+          },
+          "seed": 272
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 51,
+            "unresolved": 0
+          },
+          "seed": 273
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 63,
+            "unresolved": 0
+          },
+          "seed": 274
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 24,
+            "travel": 138,
+            "unresolved": 0
+          },
+          "seed": 275
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 16,
+            "travel": 84,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 11,
+            "travel": 57,
+            "unresolved": 0
+          },
+          "seed": 276
+        },
+        {
+          "count": {
+            "better": 0,
+            "outcome": "deadline",
+            "tick": 30,
+            "travel": 171,
+            "unresolved": 1
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 20,
+            "travel": 117,
+            "unresolved": 0
+          },
+          "seed": 277
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 0,
+            "outcome": "deadline",
+            "tick": 30,
+            "travel": 174,
+            "unresolved": 1
+          },
+          "seed": 278
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "seed": 279
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 21,
+            "travel": 120,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 72,
+            "unresolved": 0
+          },
+          "seed": 280
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 66,
+            "unresolved": 0
+          },
+          "seed": 281
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 69,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 15,
+            "travel": 69,
+            "unresolved": 0
+          },
+          "seed": 282
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 10,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 51,
+            "unresolved": 0
+          },
+          "seed": 283
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "seed": 284
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 42,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 72,
+            "unresolved": 0
+          },
+          "seed": 285
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 9,
+            "travel": 45,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 13,
+            "travel": 60,
+            "unresolved": 0
+          },
+          "seed": 286
+        },
+        {
+          "count": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 10,
+            "travel": 48,
+            "unresolved": 0
+          },
+          "local": {
+            "better": 1,
+            "outcome": "better",
+            "tick": 14,
+            "travel": 57,
+            "unresolved": 0
+          },
+          "seed": 287
+        }
+      ]
+    }
+  },
+  "interaction": {
+    "2": {
+      "mean": 0.09375,
+      "se": 0.05235146037338219
+    },
+    "4": {
+      "mean": 0.34375,
+      "se": 0.10634483433774572
+    },
+    "6": {
+      "mean": 0.3125,
+      "se": 0.08324928557283298
+    }
+  },
+  "plot": {
+    "caption": "Local-minus-count better-site wins when B is farther, minus the same contrast when B is nearer. Each point uses 32 matched seeds.",
+    "labels": [
+      "Quorum 2",
+      "Quorum 4",
+      "Quorum 6"
+    ],
+    "title": "Does quorum change the access penalty?",
+    "unit": "percentage points",
+    "values": [
+      9.375,
+      34.375,
+      31.25
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: Cite the software commit used for the calculation. The working manuscript
+  is a separate draft.
+title: gnn-domain-bees — Social evidence in honeybee nest choice and adaptive foraging
+type: software
+authors:
+- name: Active Inference Institute
+license: Apache-2.0
+version: 2026.12.16.dev10
+abstract: Two related questions motivate the simulations. Does counting each founding
+  inspection once improve correct quorum under unequal access? Does recent nectar
+  evidence improve allocation after the rewarding patch changes? How much does identifying
+  repeated dance reports improve a swarm’s decision when distant sites also cost more
+  to inspect? We extended a synthetic two-site colony with fresh inspection noise,
+  persistent scout effects, shared lineage effects, and identifiable copies of one
+  reading. Two recruitment rules used the same visit rule and round-trip budget. One
+  treated report rows as independent. The other counted copies once and accounted
+  for shared errors. In 64 moderate-copy worlds, the provenance-aware rule had 1 fewer
+  correct quorum. In 128 held-out worlds with more copies, stronger lineage variation
+  and greater route asymmetry, it had 1 more. The paired changes were −1.56 and +0.78
+  percentage points, respectively. An exact measurement control confirms that a copied
+  reading adds no precision and a fresh reading can add precision. The effect on correct
+  physical quorum depends on the closed-loop visits that follow. Earlier access and
+  serialization controls explain why measurement precision alone cannot determine
+  a swarm’s stopping outcome. In the second experiment, the proposed rule changes
+  the mean stress score by -0.4614 nectar units foregone per interval relative to
+  the comparator (paired standard error 0.0314).
+
+repository-code: "https://github.com/ActiveInferenceInstitute/gnn-domain-bees"

@@ -1,0 +1,52 @@
+{
+  "finding": "First crossing converts every simultaneous batch quorum to a unique winner. At quorum four, reversing row order changes 40 of the 70 artificial winners.",
+  "limitation": "This exhausts binary assignments of eight arrivals within a single tick, with no prior occupants or departures. It does not estimate field frequencies.",
+  "measures": {
+    "arrivals": 8,
+    "orders_per_threshold": 256,
+    "thresholds": {
+      "3": {
+        "batch": {
+          "A": 37,
+          "B": 37,
+          "simultaneous": 182
+        },
+        "first_crossing": {
+          "A": 128,
+          "B": 128
+        },
+        "simultaneous_to_unique": 182,
+        "winner_switches_under_reversal": 92
+      },
+      "4": {
+        "batch": {
+          "A": 93,
+          "B": 93,
+          "simultaneous": 70
+        },
+        "first_crossing": {
+          "A": 128,
+          "B": 128
+        },
+        "simultaneous_to_unique": 70,
+        "winner_switches_under_reversal": 40
+      },
+      "5": {
+        "batch": {
+          "A": 93,
+          "B": 93,
+          "deadline": 70
+        },
+        "first_crossing": {
+          "A": 93,
+          "B": 93,
+          "deadline": 70
+        },
+        "simultaneous_to_unique": 0,
+        "winner_switches_under_reversal": 0
+      }
+    }
+  },
+  "question": "Can serializing same-tick arrivals create an artificial unique quorum?",
+  "schema": "gnn-swarm-choice/arrival-serialization-v1"
+}

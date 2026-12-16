@@ -1,0 +1,172 @@
+{
+  "gnn_sha256": "454a3e782a473cb1ee24708453ecd41d5a2483da6029d0ad69649e2936144999",
+  "implementation_sha256": "2e9ebed78c865115a9c5eca0afd450774cfec05ffff9c4ac0b0b5b8c82876981",
+  "ledger": {
+    "evaluator.jsonl": "4ed9ad9431c85cad5cfe346dc2f29a43d5e5e3df3cba82433c32607a095302b8",
+    "trials.jsonl": "ff8398ea6600e5b7ed953328e8baa5ebf94bd55218e7e8a03d206d76b4b8e4df"
+  },
+  "methods_sha256": "3ca5eb6e0f59171b6af1d0db55f63d819c1689c46868f277aa4855a4271eaa03",
+  "microcase": {
+    "copy_variance_change": 0.0,
+    "distinct_variance": 0.019016393443,
+    "revisit_variance": 0.024197530864,
+    "same_tick_winners": 2
+  },
+  "phases": {
+    "development": {
+      "contrast": {
+        "adverse": 1,
+        "favorable": 0,
+        "max": 0.0,
+        "mean": -0.015625,
+        "min": -1.0,
+        "se": 0.015625,
+        "ties": 63
+      },
+      "n": 64,
+      "recovery": {
+        "anonymous": {
+          "max": 37,
+          "mean": 8.453125,
+          "min": 3,
+          "se": 0.64277489622
+        },
+        "count": {
+          "max": 37,
+          "mean": 21.984375,
+          "min": 5,
+          "se": 1.6248461752
+        },
+        "private": {
+          "max": 37,
+          "mean": 10.0625,
+          "min": 3,
+          "se": 1.1486437396
+        },
+        "provenance": {
+          "max": 37,
+          "mean": 8.421875,
+          "min": 3,
+          "se": 0.64001979737
+        }
+      },
+      "scores": {
+        "anonymous": {
+          "max": 1.0,
+          "mean": 0.640625,
+          "min": 0.0,
+          "se": 0.060451293443
+        },
+        "count": {
+          "max": 1.0,
+          "mean": 0.234375,
+          "min": 0.0,
+          "se": 0.053369535239
+        },
+        "private": {
+          "max": 1.0,
+          "mean": 0.53125,
+          "min": 0.0,
+          "se": 0.062870923138
+        },
+        "provenance": {
+          "max": 1.0,
+          "mean": 0.625,
+          "min": 0.0,
+          "se": 0.060993754559
+        }
+      }
+    },
+    "heldout": {
+      "contrast": {
+        "adverse": 2,
+        "favorable": 3,
+        "max": 1.0,
+        "mean": 0.0078125,
+        "min": -1.0,
+        "se": 0.017524216056,
+        "ties": 123
+      },
+      "n": 128,
+      "recovery": {
+        "anonymous": {
+          "max": 37,
+          "mean": 9.0390625,
+          "min": 3,
+          "se": 0.58634418301
+        },
+        "count": {
+          "max": 37,
+          "mean": 21.6484375,
+          "min": 3,
+          "se": 1.1436334083
+        },
+        "private": {
+          "max": 37,
+          "mean": 8.421875,
+          "min": 3,
+          "se": 0.53478983645
+        },
+        "provenance": {
+          "max": 37,
+          "mean": 8.8515625,
+          "min": 3,
+          "se": 0.59309198347
+        }
+      },
+      "scores": {
+        "anonymous": {
+          "max": 1.0,
+          "mean": 0.546875,
+          "min": 0.0,
+          "se": 0.044172419369
+        },
+        "count": {
+          "max": 1.0,
+          "mean": 0.3125,
+          "min": 0.0,
+          "se": 0.041130075017
+        },
+        "private": {
+          "max": 1.0,
+          "mean": 0.5234375,
+          "min": 0.0,
+          "se": 0.044319054717
+        },
+        "provenance": {
+          "max": 1.0,
+          "mean": 0.5546875,
+          "min": 0.0,
+          "se": 0.044101643277
+        }
+      }
+    }
+  },
+  "schema": "gnn-generative/2",
+  "spec": {
+    "baseline": "anonymous",
+    "development": "moderate-copy",
+    "direction": "max",
+    "finding": "Correct-quorum contrasts share founders, addressed draws, routes and round-trip travel caps across policies.",
+    "heldout": "high-copy-far-access",
+    "limitation": "This synthetic colony has fixed anonymous contact probabilities and observed simulated source tags in the provenance policy. It does not quantify field performance.",
+    "parameters": {
+      "horizon": 36,
+      "prior_variance": 0.04,
+      "quorum": 4,
+      "scout_variance": 0.01,
+      "scouts": 8,
+      "travel_budget": 96,
+      "visit_variance": 0.0225
+    },
+    "proposal": "provenance",
+    "question": "Does provenance-aware recruitment improve correct physical quorum under copied reports and unequal access?",
+    "roles": {
+      "action": "Action",
+      "clock": "Time",
+      "quality": "HiddenState",
+      "rating": "Observation"
+    },
+    "unit": "correct unique quorum per world"
+  }
+}

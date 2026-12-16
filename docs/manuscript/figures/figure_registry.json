@@ -1,0 +1,77 @@
+{
+  "schema_version": "template-infrastructure-figure-registry-v1",
+  "figures": [
+    {
+      "filename": "panel-1.png",
+      "caption": "Five reports carry one effective sample if copied and 2.55 if five scouts share two correlated lineages.",
+      "label": "fig:panel1",
+      "metadata": {
+        "alt_text": "effective samples. One source 1, Shared lineage 2.551, Independent 5."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-2.png",
+      "caption": "In the default replay, site B crossed the four-scout threshold with seven scouts present.",
+      "label": "fig:panel2",
+      "metadata": {
+        "alt_text": "scouts. A 2, B 7."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-3.png",
+      "caption": "Across the paired seed-17 illustrations, physical quorum occurred between ticks seven and eleven.",
+      "label": "fig:panel3",
+      "metadata": {
+        "alt_text": "ticks. Count 0 7, Count 0.6 9, Local 0 11, Local 0.6 11."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-4.png",
+      "caption": "Local-rule trajectories booked more scout travel in both of these matched-seed illustrations.",
+      "label": "fig:panel4",
+      "metadata": {
+        "alt_text": "scout-ticks. Count 0 26, Count 0.6 28, Local 0 36, Local 0.6 38."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-5.png",
+      "caption": "Counts use all seeded worlds at each setting, including deadlines and simultaneous quorums.",
+      "label": "fig:panel5",
+      "metadata": {
+        "alt_text": "worlds selecting better site. Count 0.00 50, Count 0.60 44, Local 0.00 60, Local 0.60 58."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-6.png",
+      "caption": "Local-minus-count better-site wins when B is farther, minus the same contrast when B is nearer. Each point uses 32 matched seeds.",
+      "label": "fig:panel6",
+      "metadata": {
+        "alt_text": "percentage points. Quorum 2 9.375, Quorum 4 34.375, Quorum 6 31.25."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-7.png",
+      "caption": "Mean correct unique quorum per world across the held-out worlds. Higher values are preferred. The first two rows form the paired comparison.",
+      "label": "fig:panel7",
+      "metadata": {
+        "alt_text": "correct unique quorum per world. anonymous 0.54688, provenance 0.55469, count 0.3125, private 0.52344."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "paired.png",
+      "caption": "Squares show the original 128 pairs and circles the 512 new pairs. Whiskers extend 1.96 paired standard errors either side of each mean. Panels use different units.",
+      "label": "fig:paired",
+      "metadata": {
+        "alt_text": "Original and independently generated estimates under mechanism and stress. Positive differences favor the proposed rule."
+      },
+      "generated_by": "scripts/illustrate.py"
+    }
+  ]
+}

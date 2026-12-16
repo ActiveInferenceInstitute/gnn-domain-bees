@@ -1,0 +1,14 @@
+{
+  "id": "01",
+  "series": "Collective decisions",
+  "motif": "Twelve scouts and two candidate sites",
+  "color": "#006F67",
+  "light": "#8DE5C1",
+  "interpretation": [
+    "An endorsement can repeat a measurement. The effective count discounts pairs of reports that share error.",
+    "Quorum counts scouts physically at the site. A dance on the cluster does not add an occupant.",
+    "The labels pair a decision rule with its shared variance fraction. An early decision can still favor the worse site.",
+    "Travel adds the duration booked by every departing scout. Several trips can occur during the same tick."
+  ],
+  "paper_title": "Social evidence in honeybee nest choice and adaptive foraging"
+}

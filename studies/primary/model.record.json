@@ -1,0 +1,384 @@
+{
+  "compliance": {
+    "errors": [],
+    "valid": true
+  },
+  "compliant": true,
+  "extraction": {
+    "A_matrix": null,
+    "B_matrix": null,
+    "C_vector": null,
+    "D_vector": null,
+    "E_vector": null,
+    "action_variables": [],
+    "adapter_notes": [],
+    "connections": [
+      [
+        "site_quality",
+        ">",
+        "recruitment_packets"
+      ],
+      [
+        "recruitment_packets",
+        ">",
+        "dispatch_site"
+      ],
+      [
+        "dispatch_site",
+        ">",
+        "outcome"
+      ],
+      [
+        "site_quality",
+        ">",
+        "outcome"
+      ]
+    ],
+    "control_factors": [],
+    "dimension_provenance": {
+      "num_actions": {
+        "source": "default",
+        "value": 3
+      },
+      "num_observations": {
+        "source": "default",
+        "value": 3
+      },
+      "num_states": {
+        "source": "default",
+        "value": 3
+      },
+      "num_timesteps": {
+        "source": "default",
+        "value": null
+      }
+    },
+    "equations": "recruitment_packets=observe(site_quality)\ndispatch_site=decide(recruitment_packets)\noutcome=score(site_quality,dispatch_site)",
+    "extraction_schema_version": "1.0.0",
+    "gnn_section": "ActInfPOMDP",
+    "gnn_version": "2026.12.12",
+    "initial_parameterization": {
+      "copies": 5,
+      "deadline": 10,
+      "dwell": 4,
+      "far": 5,
+      "founders": 4,
+      "hesitation": 3,
+      "near": 2,
+      "quality_gap": 0.17,
+      "quorum_high": 5,
+      "quorum_low": 3,
+      "report_noise": 0.24,
+      "scouts": 8
+    },
+    "matrices": {},
+    "matrix_provenance": {},
+    "model_annotation": "Does counting each founding inspection once improve correct quorum under unequal access? Group copied dances by originating inspection before estimating site quality. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "model_kind": "discrete",
+    "model_name": "Copied recruitment and physical quorum",
+    "model_parameters": {},
+    "num_actions": 3,
+    "num_control_factors": 0,
+    "num_observation_modalities": 1,
+    "num_observations": 3,
+    "num_state_factors": 1,
+    "num_states": 3,
+    "num_timesteps": null,
+    "observation_modalities": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "index": 0,
+        "name": "outcome",
+        "role": "factor",
+        "size": 1,
+        "type": "float"
+      }
+    ],
+    "observation_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "type": "float"
+      }
+    ],
+    "ontology_mapping": {
+      "dispatch_site": "Action",
+      "outcome": "Outcome",
+      "recruitment_packets": "Observation",
+      "site_quality": "HiddenState"
+    },
+    "passive_model": false,
+    "state_factors": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "index": 0,
+        "name": "site_quality",
+        "role": "factor",
+        "size": 1,
+        "type": "float"
+      }
+    ],
+    "state_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "site_quality",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "recruitment_packets",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "dispatch_site",
+        "type": "float"
+      }
+    ],
+    "time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+  },
+  "extraction_errors": [],
+  "gnn": {
+    "commit": "65363ceda82a1ee5e048e307bef96078de625829",
+    "version": "2026.12.12"
+  },
+  "model": {
+    "annotation": "Does counting each founding inspection once improve correct quorum under unequal access? Group copied dances by originating inspection before estimating site quality. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "connections": [
+      {
+        "sources": [
+          "site_quality"
+        ],
+        "targets": [
+          "recruitment_packets"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "recruitment_packets"
+        ],
+        "targets": [
+          "dispatch_site"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "dispatch_site"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "site_quality"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      }
+    ],
+    "gnn_section": "ActInfPOMDP",
+    "name": "Copied recruitment and physical quorum",
+    "ontology": {
+      "dispatch_site": "Action",
+      "outcome": "Outcome",
+      "recruitment_packets": "Observation",
+      "site_quality": "HiddenState"
+    },
+    "parameters": [
+      {
+        "name": "quality_gap",
+        "section": "InitialParameterization",
+        "value": 0.17
+      },
+      {
+        "name": "report_noise",
+        "section": "InitialParameterization",
+        "value": 0.24
+      },
+      {
+        "name": "founders",
+        "section": "InitialParameterization",
+        "value": 4
+      },
+      {
+        "name": "scouts",
+        "section": "InitialParameterization",
+        "value": 8
+      },
+      {
+        "name": "copies",
+        "section": "InitialParameterization",
+        "value": 5
+      },
+      {
+        "name": "near",
+        "section": "InitialParameterization",
+        "value": 2
+      },
+      {
+        "name": "far",
+        "section": "InitialParameterization",
+        "value": 5
+      },
+      {
+        "name": "quorum_low",
+        "section": "InitialParameterization",
+        "value": 3
+      },
+      {
+        "name": "quorum_high",
+        "section": "InitialParameterization",
+        "value": 5
+      },
+      {
+        "name": "deadline",
+        "section": "InitialParameterization",
+        "value": 10
+      },
+      {
+        "name": "dwell",
+        "section": "InitialParameterization",
+        "value": 4
+      },
+      {
+        "name": "hesitation",
+        "section": "InitialParameterization",
+        "value": 3
+      }
+    ],
+    "section_order": [
+      "GNNSection",
+      "GNNVersionAndFlags",
+      "ModelName",
+      "ModelAnnotation",
+      "StateSpaceBlock",
+      "Connections",
+      "InitialParameterization",
+      "Equations",
+      "Time",
+      "ActInfOntologyAnnotation",
+      "Footer"
+    ],
+    "sections": {
+      "Equations": "recruitment_packets=observe(site_quality)\ndispatch_site=decide(recruitment_packets)\noutcome=score(site_quality,dispatch_site)",
+      "Footer": "The episode unfolds inside the declared operators. This graph describes the information available at their boundaries.",
+      "Time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+    },
+    "variables": [
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "site_quality",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "recruitment_packets",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "dispatch_site",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "var_type": "observation"
+      }
+    ],
+    "version_flags": "GNN v1"
+  },
+  "model_kinds": [
+    "structural"
+  ],
+  "model_kinds_error": null,
+  "ontology_resolution": {
+    "labels": {
+      "Action": {
+        "identifier": "term-action",
+        "ontology_term": "Action",
+        "status": "resolved"
+      },
+      "HiddenState": {
+        "identifier": "term-hidden-state",
+        "ontology_term": "Hidden State",
+        "status": "resolved"
+      },
+      "Observation": {
+        "identifier": "term-observation",
+        "ontology_term": "Observation",
+        "status": "resolved"
+      },
+      "Outcome": {
+        "identifier": null,
+        "ontology_term": null,
+        "status": "not_declared"
+      }
+    },
+    "pin_commit": "ad808b12d51ec990227d52c528f62db36dfd54bc",
+    "problem": null,
+    "release": "v5",
+    "sha256": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+    "verified": true
+  },
+  "parse": {
+    "errors": [],
+    "success": true,
+    "warnings": []
+  },
+  "schema": "gnn-model-record/v1",
+  "source": {
+    "bytes": 1288,
+    "name": "model.gnn.md",
+    "sha256": "sha256:49305623f5b69df9bd8336eff49fcee7f0dbf1cc8164f3cb997b57a5a74d1af7"
+  },
+  "typecheck": {
+    "errors": [],
+    "valid": true,
+    "warnings": []
+  }
+}

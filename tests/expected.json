@@ -1,0 +1,12 @@
+{
+  "case": "01-swarm-choice",
+  "metrics": {
+    "fresh_net": 0.063266388121,
+    "repeat_net": 0.056622615876,
+    "stop_net": -0.0
+  },
+  "repository": "gnn-swarm-choice",
+  "schema": "gnn-research/reference-v1",
+  "source_sha256": "567f3a04b141fe5364dcd9e9fc7ee8423e1c11019af92cd3e4e3556b30e16c61",
+  "stage": "synthetic"
+}

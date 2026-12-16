@@ -1,0 +1,1036 @@
+{
+  "bridge": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+  "files": {
+    "models/acquisition.gnn.md": {
+      "graph": {
+        "annotations": {
+          "read": "Action",
+          "sensor": "LikelihoodMapping",
+          "signal": "Observation",
+          "state": "HiddenState",
+          "transition": "TransitionMatrix"
+        },
+        "axes": {
+          "belief": [
+            2
+          ],
+          "fee": [
+            2
+          ],
+          "read": [
+            2
+          ],
+          "risk": [
+            1
+          ],
+          "sensor": [
+            3,
+            2,
+            2
+          ],
+          "signal": [
+            3
+          ],
+          "state": [
+            2
+          ],
+          "transition": [
+            2,
+            2
+          ]
+        },
+        "edges": [
+          [
+            [
+              "state"
+            ],
+            "DIRECTED",
+            [
+              "sensor"
+            ]
+          ],
+          [
+            [
+              "read"
+            ],
+            "DIRECTED",
+            [
+              "sensor"
+            ]
+          ],
+          [
+            [
+              "sensor"
+            ],
+            "DIRECTED",
+            [
+              "signal"
+            ]
+          ],
+          [
+            [
+              "signal"
+            ],
+            "DIRECTED",
+            [
+              "belief"
+            ]
+          ],
+          [
+            [
+              "belief"
+            ],
+            "DIRECTED",
+            [
+              "transition"
+            ]
+          ],
+          [
+            [
+              "transition"
+            ],
+            "DIRECTED",
+            [
+              "state"
+            ]
+          ],
+          [
+            [
+              "fee"
+            ],
+            "DIRECTED",
+            [
+              "risk"
+            ]
+          ],
+          [
+            [
+              "belief"
+            ],
+            "DIRECTED",
+            [
+              "risk"
+            ]
+          ],
+          [
+            [
+              "risk"
+            ],
+            "DIRECTED",
+            [
+              "read"
+            ]
+          ]
+        ],
+        "horizon": 2,
+        "name": "01-swarm-choice optional sensing",
+        "parameters": {
+          "early_cost": 0.012,
+          "late_cost": 0.06,
+          "outcomes": 3,
+          "prior_yes": 0.72
+        }
+      },
+      "identifiers": {
+        "read": "term-action",
+        "sensor": "term-likelihood",
+        "signal": "term-observation",
+        "state": "term-hidden-state",
+        "transition": "term-transition"
+      },
+      "local_roles": [
+        "belief",
+        "fee",
+        "risk"
+      ],
+      "original_labels": {},
+      "sha256": "836d262f2ec546a6f9b606a8c51019ce91fe7f26461850fcfd366e422f79da0c"
+    },
+    "models/reference.gnn.md": {
+      "graph": {
+        "annotations": {
+          "A": "LikelihoodMapping",
+          "B": "TransitionMatrix",
+          "C": "Preference",
+          "D": "Prior",
+          "G": "ExpectedFreeEnergy",
+          "o": "Observation",
+          "s": "HiddenState",
+          "u": "Action"
+        },
+        "axes": {
+          "A": [
+            3,
+            2,
+            3
+          ],
+          "B": [
+            2,
+            2
+          ],
+          "C": [
+            3
+          ],
+          "D": [
+            2
+          ],
+          "E": [
+            3
+          ],
+          "G": [
+            3
+          ],
+          "K": [
+            3
+          ],
+          "o": [
+            3
+          ],
+          "q_pi": [
+            3
+          ],
+          "s": [
+            2
+          ],
+          "u": [
+            3
+          ]
+        },
+        "edges": [
+          [
+            [
+              "s"
+            ],
+            "DIRECTED",
+            [
+              "A"
+            ]
+          ],
+          [
+            [
+              "u"
+            ],
+            "DIRECTED",
+            [
+              "A"
+            ]
+          ],
+          [
+            [
+              "A"
+            ],
+            "DIRECTED",
+            [
+              "o"
+            ]
+          ],
+          [
+            [
+              "D"
+            ],
+            "DIRECTED",
+            [
+              "s"
+            ]
+          ],
+          [
+            [
+              "s"
+            ],
+            "DIRECTED",
+            [
+              "B"
+            ]
+          ],
+          [
+            [
+              "C"
+            ],
+            "DIRECTED",
+            [
+              "G"
+            ]
+          ],
+          [
+            [
+              "K"
+            ],
+            "DIRECTED",
+            [
+              "G"
+            ]
+          ],
+          [
+            [
+              "A"
+            ],
+            "DIRECTED",
+            [
+              "G"
+            ]
+          ],
+          [
+            [
+              "D"
+            ],
+            "DIRECTED",
+            [
+              "G"
+            ]
+          ],
+          [
+            [
+              "G"
+            ],
+            "DIRECTED",
+            [
+              "q_pi"
+            ]
+          ],
+          [
+            [
+              "E"
+            ],
+            "DIRECTED",
+            [
+              "q_pi"
+            ]
+          ],
+          [
+            [
+              "q_pi"
+            ],
+            "DIRECTED",
+            [
+              "u"
+            ]
+          ]
+        ],
+        "horizon": 1,
+        "name": "Nest-site verification",
+        "parameters": {
+          "copy_probability": 0.63,
+          "fresh_cost": 0.06,
+          "fresh_missing": 0.1,
+          "fresh_no": 0.24,
+          "fresh_yes": 0.8,
+          "precision": 12.0,
+          "prior_yes": 0.72,
+          "repeat_cost": 0.012,
+          "repeat_missing": 0.05,
+          "repeat_no": 0.14,
+          "repeat_yes": 0.91
+        }
+      },
+      "identifiers": {
+        "A": "term-likelihood",
+        "B": "term-transition",
+        "C": "term-preference",
+        "D": "term-prior",
+        "G": "term-expected-free-energy",
+        "o": "term-observation",
+        "s": "term-hidden-state",
+        "u": "term-action"
+      },
+      "local_roles": [
+        "E",
+        "K",
+        "q_pi"
+      ],
+      "original_labels": {
+        "A": "LikelihoodMatrix",
+        "B": "TransitionMatrix",
+        "C": "LogPreferenceVector",
+        "D": "PriorOverHiddenStates",
+        "E": "Habit",
+        "G": "ExpectedFreeEnergy",
+        "K": "ActionCost",
+        "o": "Observation",
+        "q_pi": "PolicyPosterior",
+        "s": "HiddenState",
+        "u": "Action"
+      },
+      "sha256": "567f3a04b141fe5364dcd9e9fc7ee8423e1c11019af92cd3e4e3556b30e16c61"
+    },
+    "models/swarm-choice.gnn.md": {
+      "graph": {
+        "annotations": {
+          "action": "Action",
+          "clock": "Time",
+          "quality": "HiddenState",
+          "rating": "Observation"
+        },
+        "axes": {
+          "action": [
+            12
+          ],
+          "clock": [
+            31
+          ],
+          "dances": [
+            12,
+            2
+          ],
+          "lineage_noise": [
+            2
+          ],
+          "memory": [
+            12,
+            2
+          ],
+          "occupancy": [
+            2
+          ],
+          "preference": [
+            12,
+            2
+          ],
+          "private_noise": [
+            12
+          ],
+          "quality": [
+            2
+          ],
+          "rating": [
+            12,
+            2
+          ],
+          "score": [
+            1
+          ],
+          "stops": [
+            12,
+            2
+          ],
+          "terminal": [
+            1
+          ]
+        },
+        "edges": [
+          [
+            [
+              "quality"
+            ],
+            "DIRECTED",
+            [
+              "rating"
+            ]
+          ],
+          [
+            [
+              "lineage_noise"
+            ],
+            "DIRECTED",
+            [
+              "rating"
+            ]
+          ],
+          [
+            [
+              "private_noise"
+            ],
+            "DIRECTED",
+            [
+              "rating"
+            ]
+          ],
+          [
+            [
+              "rating"
+            ],
+            "DIRECTED",
+            [
+              "memory"
+            ]
+          ],
+          [
+            [
+              "memory"
+            ],
+            "DIRECTED",
+            [
+              "preference"
+            ]
+          ],
+          [
+            [
+              "memory"
+            ],
+            "DIRECTED",
+            [
+              "action"
+            ]
+          ],
+          [
+            [
+              "preference"
+            ],
+            "DIRECTED",
+            [
+              "action"
+            ]
+          ],
+          [
+            [
+              "dances"
+            ],
+            "DIRECTED",
+            [
+              "action"
+            ]
+          ],
+          [
+            [
+              "stops"
+            ],
+            "DIRECTED",
+            [
+              "action"
+            ]
+          ],
+          [
+            [
+              "clock"
+            ],
+            "DIRECTED",
+            [
+              "action"
+            ]
+          ],
+          [
+            [
+              "action"
+            ],
+            "DIRECTED",
+            [
+              "dances"
+            ]
+          ],
+          [
+            [
+              "action"
+            ],
+            "DIRECTED",
+            [
+              "stops"
+            ]
+          ],
+          [
+            [
+              "action"
+            ],
+            "DIRECTED",
+            [
+              "occupancy"
+            ]
+          ],
+          [
+            [
+              "clock"
+            ],
+            "DIRECTED",
+            [
+              "occupancy"
+            ]
+          ],
+          [
+            [
+              "occupancy"
+            ],
+            "DIRECTED",
+            [
+              "terminal"
+            ]
+          ],
+          [
+            [
+              "clock"
+            ],
+            "DIRECTED",
+            [
+              "terminal"
+            ]
+          ],
+          [
+            [
+              "terminal"
+            ],
+            "DIRECTED",
+            [
+              "score"
+            ]
+          ],
+          [
+            [
+              "quality"
+            ],
+            "DIRECTED",
+            [
+              "score"
+            ]
+          ],
+          [
+            [
+              "action"
+            ],
+            "DIRECTED",
+            [
+              "score"
+            ]
+          ]
+        ],
+        "horizon": 30,
+        "name": "Recruitment dependence and nest-site occupancy",
+        "parameters": {
+          "assessment_sd": 0.3,
+          "common_fraction": 0.6,
+          "contact_probability": 0.7,
+          "dance_budget": 2,
+          "deadline_ticks": 30,
+          "dwell_ticks": 2,
+          "explore_probability": 0.08,
+          "lineage_count": 2,
+          "prior_mean": 0.5,
+          "prior_sd": 0.3,
+          "qualities": [
+            0.4,
+            0.65
+          ],
+          "quorum": 4,
+          "redundancy_discount": 0.35,
+          "revisit_budget": 1,
+          "scout_count": 12,
+          "stop_budget": 1,
+          "travel_cost_per_tick": 0.05,
+          "travel_ticks": [
+            2,
+            2
+          ],
+          "uncertainty_width": 0.55
+        }
+      },
+      "identifiers": {
+        "action": "term-action",
+        "clock": "term-time",
+        "quality": "term-hidden-state",
+        "rating": "term-observation"
+      },
+      "local_roles": [
+        "dances",
+        "lineage_noise",
+        "memory",
+        "occupancy",
+        "preference",
+        "private_noise",
+        "score",
+        "stops",
+        "terminal"
+      ],
+      "original_labels": {},
+      "sha256": "fc6575f11b51e36708219ff39fbed8be58ecc01e8ed690dd39944111ef447128"
+    },
+    "models/v2.gnn.md": {
+      "graph": {
+        "annotations": {
+          "action": "Action",
+          "clock": "Time",
+          "quality": "HiddenState",
+          "rating": "Observation"
+        },
+        "axes": {
+          "action": [
+            8
+          ],
+          "booked": [
+            1
+          ],
+          "clock": [
+            37
+          ],
+          "lineage_effect": [
+            2,
+            3
+          ],
+          "occupancy": [
+            2
+          ],
+          "posterior_mean": [
+            2,
+            8
+          ],
+          "posterior_variance": [
+            2,
+            8
+          ],
+          "quality": [
+            2
+          ],
+          "rating": [
+            2,
+            8
+          ],
+          "report_id": [
+            2,
+            8
+          ],
+          "scout_effect": [
+            2,
+            8
+          ],
+          "terminal": [
+            1
+          ],
+          "visit_error": [
+            2,
+            8
+          ]
+        },
+        "edges": [
+          [
+            [
+              "quality"
+            ],
+            "DIRECTED",
+            [
+              "rating"
+            ]
+          ],
+          [
+            [
+              "lineage_effect"
+            ],
+            "DIRECTED",
+            [
+              "rating"
+            ]
+          ],
+          [
+            [
+              "scout_effect"
+            ],
+            "DIRECTED",
+            [
+              "rating"
+            ]
+          ],
+          [
+            [
+              "visit_error"
+            ],
+            "DIRECTED",
+            [
+              "rating"
+            ]
+          ],
+          [
+            [
+              "rating"
+            ],
+            "DIRECTED",
+            [
+              "posterior_mean"
+            ]
+          ],
+          [
+            [
+              "rating"
+            ],
+            "DIRECTED",
+            [
+              "posterior_variance"
+            ]
+          ],
+          [
+            [
+              "report_id"
+            ],
+            "DIRECTED",
+            [
+              "posterior_mean"
+            ]
+          ],
+          [
+            [
+              "report_id"
+            ],
+            "DIRECTED",
+            [
+              "posterior_variance"
+            ]
+          ],
+          [
+            [
+              "posterior_mean"
+            ],
+            "DIRECTED",
+            [
+              "action"
+            ]
+          ],
+          [
+            [
+              "posterior_variance"
+            ],
+            "DIRECTED",
+            [
+              "action"
+            ]
+          ],
+          [
+            [
+              "clock"
+            ],
+            "DIRECTED",
+            [
+              "action"
+            ]
+          ],
+          [
+            [
+              "booked"
+            ],
+            "DIRECTED",
+            [
+              "action"
+            ]
+          ],
+          [
+            [
+              "action"
+            ],
+            "DIRECTED",
+            [
+              "booked"
+            ]
+          ],
+          [
+            [
+              "action"
+            ],
+            "DIRECTED",
+            [
+              "visit_error"
+            ]
+          ],
+          [
+            [
+              "action"
+            ],
+            "DIRECTED",
+            [
+              "occupancy"
+            ]
+          ],
+          [
+            [
+              "action"
+            ],
+            "DIRECTED",
+            [
+              "report_id"
+            ]
+          ],
+          [
+            [
+              "clock"
+            ],
+            "DIRECTED",
+            [
+              "occupancy"
+            ]
+          ],
+          [
+            [
+              "occupancy"
+            ],
+            "DIRECTED",
+            [
+              "terminal"
+            ]
+          ],
+          [
+            [
+              "clock"
+            ],
+            "DIRECTED",
+            [
+              "terminal"
+            ]
+          ]
+        ],
+        "horizon": 36,
+        "name": "Inspection, report copying and physical quorum",
+        "parameters": {
+          "horizon": 36,
+          "prior_variance": 0.04,
+          "quorum": 4,
+          "scout_variance": 0.01,
+          "scouts": 8,
+          "travel_budget": 96,
+          "visit_variance": 0.0225
+        }
+      },
+      "identifiers": {
+        "action": "term-action",
+        "clock": "term-time",
+        "quality": "term-hidden-state",
+        "rating": "term-observation"
+      },
+      "local_roles": [
+        "booked",
+        "lineage_effect",
+        "occupancy",
+        "posterior_mean",
+        "posterior_variance",
+        "report_id",
+        "scout_effect",
+        "terminal",
+        "visit_error"
+      ],
+      "original_labels": {},
+      "sha256": "454a3e782a473cb1ee24708453ecd41d5a2483da6029d0ad69649e2936144999"
+    }
+  },
+  "finite_law": {
+    "action_report_state": [
+      [
+        [
+          0.949865,
+          0.67921
+        ],
+        [
+          0.03163499999999999,
+          0.30229
+        ],
+        [
+          0.0185,
+          0.0185
+        ]
+      ],
+      [
+        [
+          0.7200000000000001,
+          0.216
+        ],
+        [
+          0.17999999999999997,
+          0.684
+        ],
+        [
+          0.1,
+          0.1
+        ]
+      ],
+      [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    ],
+    "comparison": "strict improvement greater than 1e-14 nats",
+    "first": {
+      "information_nats": 0.0686226158761,
+      "posterior": [
+        [
+          0.7824244326845456,
+          0.21757556731545433
+        ],
+        [
+          0.21204188481675385,
+          0.7879581151832462
+        ],
+        [
+          0.72,
+          0.28
+        ]
+      ],
+      "predictive": [
+        0.8740815999999999,
+        0.1074184,
+        0.0185
+      ]
+    },
+    "last": {
+      "information_nats": 0.123266388121,
+      "posterior": [
+        [
+          0.8955223880597015,
+          0.1044776119402985
+        ],
+        [
+          0.4035874439461883,
+          0.5964125560538118
+        ],
+        [
+          0.7199999999999999,
+          0.28
+        ]
+      ],
+      "predictive": [
+        0.5788800000000001,
+        0.32111999999999996,
+        0.1
+      ]
+    },
+    "policy": [
+      0.38611911668062715,
+      0.41816294671346155,
+      0.1957179366059113
+    ],
+    "reachable_checks": 24,
+    "report_state_action": [
+      [
+        [
+          0.949865,
+          0.7200000000000001,
+          0.0
+        ],
+        [
+          0.67921,
+          0.216,
+          0.0
+        ]
+      ],
+      [
+        [
+          0.03163499999999999,
+          0.17999999999999997,
+          0.0
+        ],
+        [
+          0.30229,
+          0.684,
+          0.0
+        ]
+      ],
+      [
+        [
+          0.0185,
+          0.1,
+          1.0
+        ],
+        [
+          0.0185,
+          0.1,
+          1.0
+        ]
+      ]
+    ],
+    "scales": 6,
+    "zero_mass_policy": "no contribution"
+  },
+  "upstream": {
+    "Active_Inference_Ontology": "2e87cb3659eab765386222c33b5b7d880ca36583",
+    "Generalized_Notation_Notation": "4c249ce89d8375ee3f67afbdad30bfee704cec63",
+    "fep_formal": "a1088835807114d014fa5dc8752d8747805d4485"
+  }
+}

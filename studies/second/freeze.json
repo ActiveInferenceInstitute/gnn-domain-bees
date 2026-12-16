@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "cumulative_returns",
+    "discounted_returns"
+  ],
+  "design": "0136d306413093f62cd822a85ff9b0eed6452010c02f563543bb4ffc7e98e004",
+  "inference": "mean, paired Monte Carlo SE, symmetric beta shapes 0.5 and 1",
+  "metric": "nectar units foregone per interval",
+  "n": 512,
+  "orientation": "min",
+  "phases": [
+    "mechanism",
+    "stress"
+  ],
+  "plan": "0c7a02d5cbbde2359d8c1e3c4231d40506ae0762d74009eb6cb9ce3932627e93",
+  "preregistration": "c75993b1062921062cc19af20303838a71a2a073420163e44b7f8660c991adcc",
+  "primary_contrast": "paired signed gain within mechanism, stress and stress minus mechanism",
+  "recovery": "Mean allocation regret over the first six intervals beginning at turnover.",
+  "runner": "ded1b2181f692710e9060d90255d7c506b370e58e3de58149828fdc8a75841a4",
+  "schema": "gnn-independent/v1",
+  "statistics": "d652250bafde0332a35accb65c713adb60a5433232c79d79274dac5a4405e2b8",
+  "study": "01.second",
+  "validator": "bf51be1dfb845ef321178d404ca4383da3176b36439b18f62d3895dd91607103"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "01",
+  "repository": "gnn-domain-bees",
+  "historical": "gnn-swarm-choice",
+  "branch": "codex/01-swarm-choice",
+  "case": "01-swarm-choice",
+  "baseline": "55c770d8b5d94fa476c69500a4094dab430f0d81",
+  "studies": [
+    "primary",
+    "second"
+  ],
+  "capabilities": []
+}

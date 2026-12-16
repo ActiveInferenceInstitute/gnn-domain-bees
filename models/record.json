@@ -1,0 +1,60 @@
+{
+  "case": "01-swarm-choice",
+  "connections": 12,
+  "horizon": 1,
+  "name": "Nest-site verification",
+  "parameters": {
+    "copy_probability": 0.63,
+    "fresh_cost": 0.06,
+    "fresh_missing": 0.1,
+    "fresh_no": 0.24,
+    "fresh_yes": 0.8,
+    "precision": 12.0,
+    "prior_yes": 0.72,
+    "repeat_cost": 0.012,
+    "repeat_missing": 0.05,
+    "repeat_no": 0.14,
+    "repeat_yes": 0.91
+  },
+  "reader_commit": "574a43ed25670d52e1e6c0a8418ab25cb2f47041",
+  "repository": "gnn-swarm-choice",
+  "sha256": "567f3a04b141fe5364dcd9e9fc7ee8423e1c11019af92cd3e4e3556b30e16c61",
+  "shapes": {
+    "A": [
+      3,
+      2,
+      3
+    ],
+    "B": [
+      2,
+      2
+    ],
+    "C": [
+      3
+    ],
+    "D": [
+      2
+    ],
+    "E": [
+      3
+    ],
+    "G": [
+      3
+    ],
+    "K": [
+      3
+    ],
+    "o": [
+      3
+    ],
+    "q_pi": [
+      3
+    ],
+    "s": [
+      2
+    ],
+    "u": [
+      3
+    ]
+  }
+}

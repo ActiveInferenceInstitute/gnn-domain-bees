@@ -1,0 +1,47 @@
+{
+  "action": "dispatch_site",
+  "baseline": "packet_mean",
+  "direction": "max",
+  "latent": "site_quality",
+  "limitation": "Known origin tags and one coordinated dispatch simplify asynchronous recruitment.",
+  "mechanism": "Group copied dances by originating inspection before estimating site quality.",
+  "name": "Copied recruitment and physical quorum",
+  "observation": "recruitment_packets",
+  "parameters": {
+    "copies": 5,
+    "deadline": 10,
+    "dwell": 4,
+    "far": 5,
+    "founders": 4,
+    "hesitation": 3,
+    "near": 2,
+    "quality_gap": 0.17,
+    "quorum_high": 5,
+    "quorum_low": 3,
+    "report_noise": 0.24,
+    "scouts": 8
+  },
+  "proposal": "origin_mean",
+  "question": "Does counting each founding inspection once improve correct quorum under unequal access?",
+  "recovery": "Mean fraction of the required superior-site quorum missing by the dispatch deadline.",
+  "settings": {
+    "development": {
+      "copies": 3,
+      "far": 4,
+      "report_noise": 0.19
+    },
+    "mechanism": {
+      "copies": 5,
+      "far": 5,
+      "report_noise": 0.24
+    },
+    "stress": {
+      "copies": 8,
+      "far": 6,
+      "hesitation": 5,
+      "quorum_high": 6
+    }
+  },
+  "stress": "Cross copy amplification, unequal route duration and physical quorum size.",
+  "unit": "fraction of swarms with timely quorum at superior site"
+}

@@ -1,0 +1,41 @@
+{
+  "action": "forager_share",
+  "baseline": "cumulative_returns",
+  "direction": "min",
+  "latent": "patch_reward",
+  "limitation": "Sentinel exploration and expected patch yields omit depletion feedback and dance dynamics.",
+  "mechanism": "Discount older nectar returns when estimating current patch value.",
+  "name": "Adaptive foraging under patch turnover",
+  "observation": "sentinel_returns",
+  "parameters": {
+    "exploration": 0.15,
+    "foragers": 8,
+    "high": 0.83,
+    "low": 0.33,
+    "retention": 0.73,
+    "sampling": 0.86,
+    "ticks": 30,
+    "turnover": 13,
+    "turnover_jitter": 3
+  },
+  "proposal": "discounted_returns",
+  "question": "Does recent nectar evidence improve allocation after the rewarding patch changes?",
+  "recovery": "Mean allocation regret over the first six intervals beginning at turnover.",
+  "settings": {
+    "development": {
+      "sampling": 0.95,
+      "turnover_jitter": 1
+    },
+    "mechanism": {
+      "sampling": 0.86,
+      "turnover_jitter": 3
+    },
+    "stress": {
+      "high": 0.73,
+      "sampling": 0.62,
+      "turnover_jitter": 5
+    }
+  },
+  "stress": "Shift the rich patch at an unknown time and vary missingness in sentinel returns.",
+  "unit": "nectar units foregone per interval"
+}

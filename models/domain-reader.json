@@ -1,0 +1,76 @@
+[
+  {
+    "axes": {
+      "action": [
+        12
+      ],
+      "clock": [
+        31
+      ],
+      "dances": [
+        12,
+        2
+      ],
+      "lineage_noise": [
+        2
+      ],
+      "memory": [
+        12,
+        2
+      ],
+      "occupancy": [
+        2
+      ],
+      "preference": [
+        12,
+        2
+      ],
+      "private_noise": [
+        12
+      ],
+      "quality": [
+        2
+      ],
+      "rating": [
+        12,
+        2
+      ],
+      "score": [
+        1
+      ],
+      "stops": [
+        12,
+        2
+      ],
+      "terminal": [
+        1
+      ]
+    },
+    "edge_count": 19,
+    "file": "models/swarm-choice.gnn.md",
+    "model": "Recruitment dependence and nest-site occupancy",
+    "parameter_names": [
+      "scout_count",
+      "lineage_count",
+      "qualities",
+      "travel_ticks",
+      "deadline_ticks",
+      "dwell_ticks",
+      "quorum",
+      "assessment_sd",
+      "common_fraction",
+      "prior_mean",
+      "prior_sd",
+      "explore_probability",
+      "contact_probability",
+      "dance_budget",
+      "stop_budget",
+      "revisit_budget",
+      "uncertainty_width",
+      "redundancy_discount",
+      "travel_cost_per_tick"
+    ],
+    "reader_commit": "574a43ed25670d52e1e6c0a8418ab25cb2f47041",
+    "source_sha256": "fc6575f11b51e36708219ff39fbed8be58ecc01e8ed690dd39944111ef447128"
+  }
+]

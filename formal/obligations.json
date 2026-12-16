@@ -1,0 +1,18 @@
+{
+  "primary": {
+    "assumptions": "(origins : Finset ℕ) (scout : ℕ)",
+    "model": "49305623f5b69df9bd8336eff49fcee7f0dbf1cc8164f3cb997b57a5a74d1af7",
+    "scope": "Conditional arithmetic or set identity. The executable implementation and scientific premises require separate checks.",
+    "theorems": [
+      "ValidationBees.deduplicate_inspection"
+    ]
+  },
+  "second": {
+    "assumptions": "(flight decision : ℕ) (h : flight + 1 ≤ decision)",
+    "model": "bf6331bbb5c334267a57ab5ae48c44c647494da83d0da8f2f1662e177af0b6d4",
+    "scope": "Conditional arithmetic or set identity. The executable implementation and scientific premises require separate checks.",
+    "theorems": [
+      "ValidationBees.report_is_delayed"
+    ]
+  }
+}

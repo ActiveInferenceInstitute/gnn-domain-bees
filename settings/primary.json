@@ -1,0 +1,18 @@
+{
+  "development": {
+    "copies": 3,
+    "far": 4,
+    "report_noise": 0.19
+  },
+  "mechanism": {
+    "copies": 5,
+    "far": 5,
+    "report_noise": 0.24
+  },
+  "stress": {
+    "copies": 8,
+    "far": 6,
+    "hesitation": 5,
+    "quorum_high": 6
+  }
+}

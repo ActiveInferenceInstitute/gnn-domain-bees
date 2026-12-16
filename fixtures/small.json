@@ -1,0 +1,24 @@
+{
+  "schema": "gnn-swarm-choice/config-v1",
+  "scout_count": 12,
+  "lineage_count": 2,
+  "sites": [
+    {"label": "A", "quality": 0.40, "travel_ticks": 2},
+    {"label": "B", "quality": 0.65, "travel_ticks": 2}
+  ],
+  "deadline_ticks": 30,
+  "dwell_ticks": 2,
+  "quorum": 4,
+  "assessment_sd": 0.30,
+  "common_fraction": 0.60,
+  "prior_mean": 0.50,
+  "prior_sd": 0.30,
+  "explore_probability": 0.08,
+  "contact_probability": 0.70,
+  "dance_budget": 2,
+  "stop_budget": 1,
+  "revisit_budget": 1,
+  "uncertainty_width": 0.55,
+  "redundancy_discount": 0.35,
+  "travel_cost_per_tick": 0.05
+}

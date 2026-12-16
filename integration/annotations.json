@@ -1,0 +1,31 @@
+{
+  "models/acquisition.gnn.md": {
+    "read": "Action",
+    "sensor": "LikelihoodMapping",
+    "signal": "Observation",
+    "state": "HiddenState",
+    "transition": "TransitionMatrix"
+  },
+  "models/reference.gnn.md": {
+    "A": "LikelihoodMapping",
+    "B": "TransitionMatrix",
+    "C": "Preference",
+    "D": "Prior",
+    "G": "ExpectedFreeEnergy",
+    "o": "Observation",
+    "s": "HiddenState",
+    "u": "Action"
+  },
+  "models/swarm-choice.gnn.md": {
+    "action": "Action",
+    "clock": "Time",
+    "quality": "HiddenState",
+    "rating": "Observation"
+  },
+  "models/v2.gnn.md": {
+    "action": "Action",
+    "clock": "Time",
+    "quality": "HiddenState",
+    "rating": "Observation"
+  }
+}

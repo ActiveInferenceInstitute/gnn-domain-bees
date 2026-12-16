@@ -1,0 +1,15 @@
+{
+  "development": {
+    "sampling": 0.95,
+    "turnover_jitter": 1
+  },
+  "mechanism": {
+    "sampling": 0.86,
+    "turnover_jitter": 3
+  },
+  "stress": {
+    "high": 0.73,
+    "sampling": 0.62,
+    "turnover_jitter": 5
+  }
+}
