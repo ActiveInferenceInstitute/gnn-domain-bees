@@ -182,3 +182,97 @@ Restoring sampling recovered only part of the difference between settings. Even 
 ## Limits of the comparison
 
 The two studies use different labels. The three settings within a study reuse labels, and the paired errors preserve this dependence. The restoration changes one parameter at the stressed values of all others. Its effect can differ at another point in the model. The Lean results establish conditional statements. The matching executable checks test their boundaries on constructed examples. Neither step establishes that the assumed data-generating process holds in the field.
+
+
+# Exploratory sensitivity of the comparisons
+
+We chose the following diagnostics after examining the registered outcomes. All calculations reuse the public labels. The comparisons describe what happens inside the simulators and supply no independent replication.
+
+## Changing two assumptions together
+
+Write $g_i(a,b)$ for the oriented gain on label $i$. The registered parameter moves from the stressed value $a_0$ to the restored value $a_1$. We repeat that comparison after changing a second parameter from $b_0$ to $b_1$. For each label we calculate
+
+$$
+I_i = [g_i(a_1,b_1)-g_i(a_0,b_1)]-[g_i(a_1,b_0)-g_i(a_0,b_0)].
+$$ {#eq:twofactors}
+
+The interaction in [@eq:twofactors] has the units of gain. We average it over 512 labels and calculate the standard error from the paired interactions. A small interaction can coexist with different gains throughout the grid. In a sequential simulation the same random stream can yield a different event sequence after the first parameter change.
+
+## Timely quorum
+
+Does reducing the high quorum by one scout make earlier departures consequential?
+
+The proposal `origin_mean` competes with `packet_mean`. Gain is measured in fraction of swarms with timely quorum at superior site. The two gain columns vary `quorum_high`.
+
+| Hesitation | Original 6, gain (SE) | Alternate 5, gain (SE) |
+| --- | --- | --- |
+| 5 | 0.025635 (0.0070297) | 0.031982 (0.0085689) |
+| 4 | 0.031982 (0.0080069) | 0.033936 (0.00897) |
+| 3 | 0.032715 (0.0086984) | 0.035645 (0.0092036) |
+
+The original endpoint change was 0.0070801 (0.0028849). The alternative change was 0.0036621 (0.0016313). Their paired interaction was **-0.003418 (0.0026728)** in the same units.
+
+At the original setting of the second parameter, moving between endpoints changed the released observations for 0 labels, the pair of policy outputs for 0 and the pair of scores for 218. The gain changed for 48 labels. The winning policy switched strictly for 0. A policy output can include a probability even when the terminal action stays the same.
+
+Earlier departures alter realized occupancy even when both policies emit exactly the same records as before. Changing the quorum from six to five scouts roughly halves the endpoint contrast. A field test would need arrival times and physical occupancy separately from inspection messages.
+
+## Nectar saved per interval
+
+Does longer memory blunt the benefit of extra sampling after turnover?
+
+The proposal `discounted_returns` competes with `cumulative_returns`. Gain is measured in nectar units foregone per interval. The two gain columns vary `retention`.
+
+| Sampling | Original 0.73, gain (SE) | Alternate 0.9, gain (SE) |
+| --- | --- | --- |
+| 0.62 | 0.45733 (0.014987) | 0.32929 (0.011217) |
+| 0.68 | 0.4709 (0.015112) | 0.33935 (0.01105) |
+| 0.74 | 0.47447 (0.014581) | 0.34234 (0.011197) |
+| 0.8 | 0.47746 (0.0142) | 0.34708 (0.011163) |
+| 0.86 | 0.48686 (0.014006) | 0.35882 (0.010692) |
+
+The original endpoint change was 0.029531 (0.011818). The alternative change was 0.029531 (0.0098257). Their paired interaction was **0 (0.0078773)** in the same units.
+
+At the original setting of the second parameter, moving between endpoints changed the released observations for 512 labels, the pair of policy outputs for 494 and the pair of scores for 484. The gain changed for 469 labels. The winning policy switched strictly for 35. A policy output can include a probability even when the terminal action stays the same.
+
+Increasing sampling helps discounted returns at both memory settings. Longer retention reduces the advantage at every sampled rate, yet the two endpoint slopes agree to display precision. The intermediate gains differ. Sampling and forgetting cannot be estimated from a single endpoint difference.
+
+The two cover panels show these gains in their respective units. Bars represent one paired standard error within a cell. A line joins evaluated settings to guide the eye. It does not specify an interpolation law.
+
+## What is recovery worth?
+
+Let $g$ denote mean gain and $r$ the proposed policy’s mean recovery loss minus the baseline’s. A nonnegative weight $t$ converts recovery units into score units. For this hypothetical tradeoff,
+
+$$
+U(t)=g-tr,\qquad
+(\forall t\geq 0,\ U(t)>0)\ \Longleftrightarrow\ (g>0\ \land\ r\leq 0).
+$$ {#eq:recoverysign}
+
+The equivalence in [@eq:recoverysign] follows by testing zero and allowing arbitrarily large weights. Recovery may already contribute to the primary score. The weight measures an additional preference and needs a separate justification before practical use.
+
+## How concentrated is a strict lead?
+
+Orient individual contributions $x_i$ toward the leading arm. For any threshold $z\geq 0$, removing a set $D$ of at most $k$ labels discards a total bounded by
+
+$$
+\sum_{i\in D} x_i\ \leq\ kz+\sum_i\max(0,x_i-z).
+$$ {#eq:omitpairs}
+
+Each term is at most its capped part plus the positive excess. Sorting contributions from largest to smallest attains the worst removal. We report the smallest prefix that can erase the lead while retaining at least one label. A zero denotes an initial tie. If every pair favors one policy, no such prefix exists. The bound in [@eq:omitpairs] holds regardless of the probability that a particular pair goes missing.
+
+| Setting | Study I omissions | Study II omissions |
+|:---|---:|---:|
+| Mechanism | 26 | 474 |
+| Stress | 27 | 388 |
+| Restored | 34 | 417 |
+
+In the mechanism setting, removing the 26 most favorable swarms erases the quorum advantage. Erasing the allocation advantage requires 474 selected omissions. The two scores have different units, but each sensitivity calculation uses 512 pairs. The difference shows how strongly the first result depends on a small set of favorable outcomes.
+
+The accompanying Lean development proves the conditional inequalities and checks recorded comparisons. The proofs do not establish field validity or the appropriateness of any recovery weight.
+
+## What travel and recruitment can each explain
+
+Counting inspection origins removes one source of dependence in the simulated ratings. A real swarm has another route to the same outcome. Scouts can direct stop signals toward supporters of a competing site [@seeley2012stop]. A decline in repeated recruitment could therefore reflect cross-inhibition even if no scout recognizes two dances as copies. The distinction matters here because a better ranking still has to produce enough simultaneous visitors before the deadline.
+
+A prospective comparison could pair time-stamped dance records with independent counts at candidate sites. Fix the prediction time before inspecting outcomes. For each swarm, score the predicted superior site first, then the time to sustained occupancy at that site. Compare models using packet count, distinct marked visitors, and observed stop signals. A marked visitor can inspect a site more than once, so visitor identity alone cannot define a founding inspection. Repeat the analysis on visits with complete departure and return histories. If the distinct-visit advantage vanishes after conditioning on inhibition and trip time in held-out swarms, the copy explanation loses support.
+
+Patch turnover gives a different test. Rapid reallocation can follow more frequent encounters with the changed patch even when the weight on each return is constant. Align foraging records by independently measured changes in reward and compare reallocations after the same number of fresh returns. A benefit that tracks elapsed time alone favors a clock-based decay rule. A benefit that follows the arrival of new samples favors an update driven by encounters. Hold out whole colonies so shared experience cannot appear in both calibration and evaluation.
