@@ -40,6 +40,6 @@ The [registration commit](https://github.com/ActiveInferenceInstitute/gnn-domain
 
 Use [the versioned source](https://github.com/ActiveInferenceInstitute/gnn-domain-bees/tree/v2026.12.16) to reproduce the figures. The `exploratory` directory records the additional analysis. The [formal checks](https://github.com/ActiveInferenceInstitute/gnn-research/tree/v2026.12.16/formal/recovery-check) separate calculations on recorded scores from conditional statements proved in Lean. The earlier experiments retain their own labels, protocols and numerical checks.
 
-## Authorship and disclosure
+## Authorship and AI assistance
 
 Daniel Ari Friedman is the named author. Codex and Sol assisted with code, numerical analysis, formalization, literature review, figures and writing. This is a preprint. The computational checks do not constitute independent peer review.
