@@ -6,7 +6,7 @@
     "exploratory/test_sensitivity.py": "3bdbfcad968819391d7af17ad84b6ae1a2a440446fa65263ec2ab86f2d77cbad",
     "scripts/illustrate.py": "f021fff9700fe75853daabc99503015bdd4589cb641cc8adb0a6efaddc1e8a96",
     "scripts/offline.py": "5a5002992a1d20e20882448c9fc0f60f8c7fc4467763f6e382a8575f2961a68c",
-    "tests/test_publication.py": "76df576417bf53901cb16b1eda7470288504fda1ce3d16baa89dcc0ec3ebdc4c"
+    "tests/test_publication.py": "1fe0d8475ed7c2ebd2cd321da5c8ed833a7c18a3946426613899b148a31153ec"
   },
   "doi": "10.5281/zenodo.25247832",
   "heading": "Count each inspection once; discount old returns",
