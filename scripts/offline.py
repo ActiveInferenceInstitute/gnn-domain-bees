@@ -157,6 +157,11 @@ def create() -> None:
     if pdf_order != expected or html_order != expected or not labels:
         raise ValueError(("Display numbering disagreement", expected, pdf_order, html_order))
     pdf = ROOT / "output/pdf" / (ROOT.name + "_combined.pdf")
+    info = subprocess.check_output(["pdfinfo", str(pdf)], text=True)
+    match = re.search(r"^Pages:\s+(\d+)\s*$", info, re.M)
+    if match is None:
+        raise ValueError("Missing PDF page count")
+    pages = int(match.group(1))
     printed = subprocess.check_output(["pdftotext", "-layout", str(pdf), "-"], text=True)
     cover = printed.split("\f")[0]
     for field in (author["name"], author["affiliation"], contact, orcid, "DOI: " + status):
@@ -206,6 +211,7 @@ def create() -> None:
         "integration_sha256": digest(ROOT / "evidence/integration.json"),
         "offline_sha256": digest(path),
         "figures": a.figures,
+        "pages": pages,
         "mathml": a.maths,
         "numbered_equations": dict(expected),
         "contact": contact,

@@ -165,6 +165,15 @@ class PublicationTests(previous.PublicationTests):
         self.assertIn(publication["alt"], config)
         self.assertIn("title: " + publication["title"], config)
 
+    def test_offline_receipt_pages(self):
+        receipt_path = ROOT / "paper/receipt.json"
+        if not receipt_path.is_file():
+            self.skipTest("No committed offline receipt")
+        receipt = json.loads(receipt_path.read_bytes())
+        self.assertIsInstance(receipt.get("pages"), int)
+        self.assertGreater(receipt["pages"], 10)
+        self.assertLessEqual(receipt["pages"], 200)
+
     def test_verified_new_references(self):
         bib = (ROOT / "docs/manuscript/references.bib").read_text()
         expected = {
