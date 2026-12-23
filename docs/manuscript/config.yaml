@@ -2,7 +2,7 @@ paper:
   title: Social evidence in honeybee nest choice and adaptive foraging
   cover:
     image: docs/manuscript/figures/cover.png
-    alt: Paired mean gains with standard errors for Timely quorum and Nectar saved per interval under two alternative settings.
+    alt: 'Graphical abstract. Headline: Count each inspection once; discount old returns. Left: schematics of Study I nest choice (origin rule and physical quorum) and Study II foraging (hidden patch turnover and discounted sentinel returns). Right: paired mean gains across 512 synthetic worlds per study with 95% intervals: Study I timely quorum (fraction of swarms) stress +0.0256 (paired SE 0.0070), restored +0.0327 (SE 0.0087); Study II nectar saved per interval stress +0.4573 (SE 0.0150), restored +0.4869 (SE 0.0140). Scope: synthetic paired simulations, not field data; DOI 10.5281/zenodo.25247832.'
   frontmatter:
   - 00a_plate.md
   - 00b_plate.md

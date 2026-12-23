@@ -3,73 +3,91 @@
   "figures": [
     {
       "filename": "panel-1.png",
-      "caption": "Five reports carry one effective sample if copied and 2.55 if five scouts share two correlated lineages.",
+      "caption": "Five endorsements yield 1.00 effective samples when copied from one inspection, 2.55 when five scouts share two correlated lineages at ρ = 0.60, and 5.00 when independent (deterministic fixed-endorsement control).",
       "label": "fig:panel1",
       "metadata": {
-        "alt_text": "effective samples. One source 1, Shared lineage 2.551, Independent 5."
+        "alt_text": "Effective independent samples out of five reports: one source 1.00, shared lineage 2.55, independent 5.00. Report tokens show copies, two lineage groups of 3 and 2, and five distinct scouts; scripted zero-arrival replay reaches deadline tick 30 with both sites empty."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-2.png",
-      "caption": "In the default replay, site B crossed the four-scout threshold with seven scouts present.",
+      "caption": "In the default local-rule replay at seed 17, site B crossed the 4-scout quorum threshold at tick 11 with 7 scouts present while site A held 2.",
       "label": "fig:panel2",
       "metadata": {
-        "alt_text": "scouts. A 2, B 7."
+        "alt_text": "Physical occupancy at terminal tick 11 of the seed-17 local-rule replay: site A has 2 scouts, site B has 7 scouts, and the dashed quorum threshold is 4 scouts. True qualities are A 0.40 and B 0.65; booked travel is 38 scout-ticks."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-3.png",
-      "caption": "Across the paired seed-17 illustrations, physical quorum occurred between ticks seven and eleven.",
+      "caption": "Across the paired seed-17 illustrations, physical quorum occurred between ticks 7 and 11; raising shared error from 0.00 to 0.60 changed the count-policy terminal tick from 7 to 9 and left the local-policy terminal tick at 11.",
       "label": "fig:panel3",
       "metadata": {
-        "alt_text": "ticks. Count 0 7, Count 0.6 9, Local 0 11, Local 0.6 11."
+        "alt_text": "Terminal quorum ticks on the seed-17 paired illustrations: count at rho 0.00 tick 7, count at rho 0.60 tick 9, local at rho 0.00 tick 11, local at rho 0.60 tick 11; deadline is 30 ticks."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-4.png",
-      "caption": "Local-rule trajectories booked more scout travel in both of these matched-seed illustrations.",
+      "caption": "Local-rule trajectories booked 10 more scout-ticks than counting at ρ = 0.00 (36 vs 26) and 10 more at ρ = 0.60 (38 vs 28); travel charge is 0.05 cost units per scout-tick.",
       "label": "fig:panel4",
       "metadata": {
-        "alt_text": "scout-ticks. Count 0 26, Count 0.6 28, Local 0 36, Local 0.6 38."
+        "alt_text": "Booked scout-ticks before decision for seed-17 runs: count rho 0.00 26, count rho 0.60 28, local rho 0.00 36, local rho 0.60 38 scout-ticks; cost equivalents 1.30, 1.40, 1.80, 1.90 cost units."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-5.png",
-      "caption": "Counts use all seeded worlds at each setting, including deadlines and simultaneous quorums.",
+      "caption": "Over 64 paired seeds, raising shared rating error from 0.00 to 0.60 changed unique better-site selections from 50 to 44 under count (paired Δ −9.4 percentage points, SE 5.8) and from 60 to 58 under local (Δ −3.1 percentage points, SE 2.2); all terminal outcomes remain in the denominator.",
       "label": "fig:panel5",
       "metadata": {
-        "alt_text": "worlds selecting better site. Count 0.00 50, Count 0.60 44, Local 0.00 60, Local 0.60 58."
+        "alt_text": "Stacked bars of terminal outcomes out of 64 paired worlds. Count rho 0.00: better 50, worse 14, simultaneous 0, deadline 0. Count rho 0.60: better 44, worse 17, simultaneous 3, deadline 0. Local rho 0.00: better 60, worse 4, simultaneous 0, deadline 0. Local rho 0.60: better 58, worse 6, simultaneous 0, deadline 0. Paired changes: count net -6 wins; local net -2 wins."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-6.png",
-      "caption": "Local-minus-count better-site wins when B is farther, minus the same contrast when B is nearer. Each point uses 32 matched seeds.",
+      "caption": "Local-minus-count better-site wins when B is farther, minus the same contrast when B is nearer: 9.38 (SE 5.24) at quorum 2, 34.38 (SE 10.63) at quorum 4, 31.25 (SE 8.32) at quorum 6 percentage points; each cell uses 32 matched seeds and whiskers span ±1.96 paired SE.",
       "label": "fig:panel6",
       "metadata": {
-        "alt_text": "percentage points. Quorum 2 9.375, Quorum 4 34.375, Quorum 6 31.25."
-      },
-      "generated_by": "scripts/illustrate.py"
-    },
-    {
-      "filename": "panel-7.png",
-      "caption": "Mean correct unique quorum per world across the held-out worlds. Higher values are preferred. The first two rows form the paired comparison.",
-      "label": "fig:panel7",
-      "metadata": {
-        "alt_text": "correct unique quorum per world. anonymous 0.54688, provenance 0.55469, count 0.3125, private 0.52344."
+        "alt_text": "Access-by-quorum contrast in percentage points with 95% intervals: quorum 2: far-minus-near change 9.38 (SE 5.24), near -6.250, far +3.125, extra far travel -0.125 scout-ticks, quorum 4: far-minus-near change 34.38 (SE 10.63), near -6.250, far +28.125, extra far travel +15.000 scout-ticks, quorum 6: far-minus-near change 31.25 (SE 8.32), near +0.000, far +31.250, extra far travel +22.875 scout-ticks."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "paired.png",
-      "caption": "Squares show the original 128 pairs and circles the 512 new pairs. Whiskers extend 1.96 paired standard errors either side of each mean. Panels use different units.",
+      "caption": "Squares show original paired studies (128 worlds per setting) and circles independent validation (512 fresh labels per study, reused across mechanism and stress) under mechanism and stress. Points are oriented mean gains, whiskers span ±1.96 paired SE, and panels use different units.",
       "label": "fig:paired",
       "metadata": {
-        "alt_text": "Original and independently generated estimates under mechanism and stress. Positive differences favor the proposed rule."
+        "alt_text": "Two panels of oriented paired gains with 95% intervals. Study I (fraction timely quorum at superior site): mechanism original 0.0391 (SE 0.0143), validation 0.0410 (SE 0.0082); stress original 0.0508 (SE 0.0150), validation 0.0432 (SE 0.0072). Study II (nectar units saved per interval): mechanism original 0.787 (SE 0.0323), validation 0.789 (SE 0.0159); stress original 0.461 (SE 0.0314), validation 0.448 (SE 0.0151). Positive values favor the proposed rule."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "evidence-forest.png",
+      "caption": "Oriented paired gains across earlier paired studies, independent validation and prospective replication for both studies. Points show paired mean gains and whiskers span ±1.96 paired SE; panels use study-specific units and settings within a sample reuse labels.",
+      "label": "fig:evidence-forest",
+      "metadata": {
+        "alt_text": "Forest plots of paired gains with 95% intervals. Study I: Earlier · dev (n=64) -0.0156 (SE 0.0156); Earlier · mech (n=128) +0.0391 (SE 0.0143); Earlier · stress (n=128) +0.0508 (SE 0.0150); Validation · mech (n=512) +0.0410 (SE 0.0082); Validation · stress (n=512) +0.0432 (SE 0.0072); Prospective · mech (n=512) +0.0254 (SE 0.0087); Prospective · stress (n=512) +0.0256 (SE 0.0070); Prospective · restored (n=512) +0.0327 (SE 0.0087) | Study II: Earlier · dev (n=64) +0.9290 (SE 0.0363); Earlier · mech (n=128) +0.7871 (SE 0.0323); Earlier · stress (n=128) +0.4614 (SE 0.0314); Validation · mech (n=512) +0.7893 (SE 0.0159); Validation · stress (n=512) +0.4479 (SE 0.0151); Prospective · mech (n=512) +0.7674 (SE 0.0162); Prospective · stress (n=512) +0.4573 (SE 0.0150); Prospective · restored (n=512) +0.4869 (SE 0.0140)."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-7.png",
+      "caption": "In 128 held-out synthetic worlds, mean correct unique quorum per world was 0.555 for provenance and 0.547 for anonymous (paired difference +0.0078, SE 0.0175; 3 favorable, 123 ties, 2 adverse), alongside private 0.523 and count 0.312.",
+      "label": "fig:panel7",
+      "metadata": {
+        "alt_text": "Held-out mean correct unique quorum per world across 128 worlds: provenance 0.555, anonymous 0.547, private 0.523, count 0.312. Paired provenance minus anonymous difference +0.0078 with paired SE 0.0175, 3 favorable, 123 ties, 2 adverse worlds."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "design.png",
+      "caption": "Design of the two paired synthetic studies: arms, information boundaries, stress and restored factors, endpoints, and the four evidence streams (earlier paired control, independent validation, prospective public replication, and exploratory reanalysis).",
+      "label": "fig:design",
+      "metadata": {
+        "alt_text": "Protocol schematic. Study I compares provenance-aware with anonymous recruitment on fraction of swarms with timely quorum at superior site; settings vary copies (3/5/8), far route (4/5/6), hesitation stress 5, restored 3. Study II compares discounted with cumulative returns on nectar units foregone per interval; sampling is 0.95/0.86/0.62, restored 0.86, with retention 0.73 and 8 foragers. Evidence streams are earlier paired control, independent validation, prospective replication (512 paired worlds per study) and exploratory reanalysis of the same public labels."
       },
       "generated_by": "scripts/illustrate.py"
     }

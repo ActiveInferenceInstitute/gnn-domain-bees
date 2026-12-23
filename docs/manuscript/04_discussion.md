@@ -1,278 +1,51 @@
-# Interpretation of the original control
+# Discussion
 
-Distinct inspections improve the working estimate under the stated noise model. The near-zero correct-quorum contrasts show that this gain need not carry through to the colony’s terminal choice. A belief update can affect subsequent travel, contacts and stop timing before it changes who reaches a site. The exact control isolates information in the reports. The paired colony regimes measure the consequences of different actions under a common cap.
+## Interpreting the two primary contrasts
 
-Earlier access experiments changed inhibition, uncertainty-triggered revisits and signal discounting together. Their gains for the better but farther site came with additional travel at the larger thresholds. The revised study gives the two focal rules the same booking cap and action formula. Its timing remains a simplifying model. In particular, source labels are observable in the provenance arm, lineage is fixed within each simulation, and contact draws do not represent observed interactions. The high-copy held-out regime also changes the route and lineage variation. Its mean cannot identify separate effects of these changes.
+The primary prospective estimates answer two narrow mechanistic questions in opposite directions of emphasis. Counting each founding inspection once modestly improves timely physical quorum in the paired dispatch model, and the gain persists across mechanism, stress and single-factor restoration settings ([@tbl:prospective-quorum]). Yet the quorum outcome is dominated by ties: most paired worlds reach the same quorum status under provenance and anonymous rules, and the original development contrast is slightly negative. This pattern is what a timing-sensitive collective decision process should produce. Distinct inspections improve the working estimate under the stated noise model, but a belief update can affect subsequent travel, contacts and stop timing before it changes who reaches a site. The exact fixed-endorsement control isolates information in the reports: copying one inspection adds no precision, two lineages share only part of their effective sample, and five independent assessments carry the full count ([@def:effective-endorsement], [@fig:panel1]). The closed-loop and paired colony regimes measure the consequences of different actions under a common cap rather than an isolated posterior variance.
 
-Field observations distinguish attendance, dance signaling and preparation for departure [@seeley2004quorum; @seeley2003choosing]. A prospective validation would record cavity visits and dance reports with linked scout identifiers, preserve censoring at departures and observation deadlines, and estimate dependence on one set of colonies. Held-out colonies and route contrasts could then check calibration of the predicted inspection differences and observed unique-quorum frequencies. The two simulated routes and fixed dwell provide no conversion to field minutes. Inhibition and attrition would need separate measurement [@seeley2008sensory].
+Discounting older nectar returns produces a larger and more consistent advantage, but its size depends on the balance between how fast the rich patch switches and how often fresh sentinel samples arrive ([@tbl:prospective-foraging]). Under turnover, a cumulative average keeps weighting returns from before the reversal; a retention factor below one lets new observations move the estimated patch value sooner. Restoring sampling to a higher value improves the discounted rule, and the endpoint contrast between the two sampling levels is positive at both retention settings, although intermediate cells differ ([@tbl:grid-foraging]). The recovery endpoint tells the same story from the allocation-regret perspective: the proposed rule lowers regret over the first six intervals after turnover. Unlike the nest-choice study, most foraging pairs are decisive; the narrower stress advantage reflects the harder environment rather than a preponderance of ties.
 
-# Two linked experiments
+The earlier experiments are informative precisely because they do not collapse into a single unanimous result. In the original paired study, provenance helped under stress while slightly hurting development, and the closed-loop held-out contrast was near zero with 123 ties in 128 worlds ([@tbl:heldout]). Earlier access experiments changed inhibition, uncertainty-triggered revisits and signal discounting together; their gains for the better but farther site came with additional travel at larger thresholds. The revised experiments give the two focal rules the same booking cap and action formula and expose the trade-off: local recruitment books more travel in every access cell, even when it also improves better-site quorum ([@tbl:access]). These findings qualify rather than confirm a general claim that provenance always helps.
 
-The first experiment isolates a mechanism in the original problem. The second asks a distinct question with a new observation and decision model. Both use synthetic worlds. The development sample comprises 64 seeds. Two held-out settings reuse 128 new seeds, so estimates across these settings are dependent. Each contrast uses a single paired difference per world. A world containing multiple agents, events or factorial cells contributes one observation.
+## Relation to experimental and modelling accounts
 
-## Independent inspections and timely physical quorum
+The empirical nest-site literature distinguishes several processes that are easy to conflate in a single score: scouts inspect cavities, advertise them through dances, accumulate physically at a cavity, and respond to stop signals [@seeley1999group; @seeley2003choosing; @seeley2004quorum; @seeley2008sensory; @seeley2012stop]. Our model represents the first three explicitly and the fourth only as an anonymous count-discounting control. In the formal boundary, lowering a quorum changes success exactly when the dispatched site is superior and its peak occupancy lies between the two thresholds [@prop:threshold-decision-boundary], which explains why faster departures matter more when a distant site barely misses or barely clears a threshold. The result is conditional on dispatch and occupancy: it cannot say whether natural colonies use a quorum rule at a particular value, nor whether scout arrival times follow the modelled distributions. Sumpter and Pratt's synthesis of quorum responses and Conradt and Roper's general treatment of group decisions place these mechanisms in a wider space of speed–accuracy trade-offs [@sumpter2009quorum; @conradt2003group]. The best-of-N and cross-inhibition models of Reina and colleagues and Pais and colleagues show how recruitment and inhibition can produce value-sensitive collective choices across alternatives [@reina2017model; @pais2013mechanism]; our experiments hold alternatives at two and vary evidence aggregation or recency, complementing those dynamical analyses with paired estimators and explicit information boundaries. List, Elsholtz and Seeley's agent-based treatment of independence and interdependence is the closest antecedent to the provenance question [@list2009independence]; our contribution is to separate copied reports from correlated but distinct lineages and to quantify the consequence for physical quorum under unequal access.
 
-Nest-site quorum sensing depends on scouts assembling at a candidate site [@seeley2004quorum]. Collective choice also depends on the balance between independent assessments and socially transmitted reports [@list2009independence]. This study asks whether treating repeats of a single inspection as one assessment improves the probability that the superior site receives a physical quorum when it may be harder to reach. The experiment separates the quality estimate made before departure from occupancy measured after scouts travel.
+Foraging work links waggle-dance communication to actual flight paths and to the changing use of social information over a forager's career [@riley2005flight; @biesmeijer2005use]. Seeley, Camazine and Sneyd showed how recruitment and abandonment interact when colonies choose nectar sources [@seeley1991nectar], and Donaldson-Matasci and Dornhaus showed that the benefits of communication depend on habitat and resource distribution [@donaldson2012habitat]. Our discounted-sentinel model is deliberately simpler: allocation does not affect rewards, and sentinel returns are missing at random with respect to load. That simplicity makes the regret-shift identity transparent [@eq:regret; @prop:regret-shift] and shows exactly why the same allocation shift becomes harmful after a reversal, while leaving out depletion and recruitment feedback that matter in real colonies. The optional binary sensing control addresses a different question—whether waiting to buy a second reading improves prediction under logarithmic loss—and its nats do not translate into nectar units [@blackwell1953; @eq:m8f4953e2faf6].
 
-Two sites have different fixed qualities. Several founders at each site draw private noisy inspection values. One randomly chosen founder per site can generate multiple identical dance packets. Each policy sees only imperfect ratings, packet origins, nominal route durations and the configured quorum size. Both dispatch the same cohort to the site with the better estimated quality. The packet policy averages all received values, while the origin policy averages over distinct inspections. For example, the physical quorum criterion at chosen site $i$ with arrivals $A_s$, dwell length $D$, deadline $T$ and threshold $Q$ is
+A second route to the same quorum outcome is stop signaling. Scouts can direct stop signals toward supporters of a competing site and thereby inhibit dancing [@seeley2012stop]. A decline in repeated recruitment in a real swarm could therefore reflect cross-inhibition even if no scout recognizes two dances as copies. Our packet and origin rules do not include a recognition error or targeted inhibition in the provenance arm, so the model's advantage is an upper-bound-like contrast on the information axis rather than a decomposition of natural stop-signal effects. In the fixture local policy, anonymous count discounting and stops partially substitute for provenance by suppressing advertisement; this may explain why equal-access local performance is already high and why the access manipulation, rather than provenance alone, dominates the local-versus-count comparison. The serialized-log census adds a measurement warning: if same-tick arrivals are processed one by one, a synchronous simultaneous quorum can appear to be a unique winner, and reversing row order can change which site wins ([@tbl:arrival-order], [@prop:batch-order]). Any empirical or simulation pipeline that resolves arrivals sequentially must batch updates or state explicitly how ties and ordering are handled.
 
-$$
-\max_{0\leq t\leq T}\sum_s \mathbf 1\{A_s\leq t<A_s+D\}\geq Q.
-$$ {#eq:mc22b3da153cc}
+## Limitations and threats to validity
 
-Matched factorial cells independently vary copy amplification, unequal route duration and quorum size. Site quality, founder ratings and the scout-specific departure hesitations are shared. Correct quorum requires the chosen site to be superior and to meet the occupancy threshold. A fractional shortfall records how far the best superior-site occupancy falls below the threshold, including cases in which no scouts are dispatched there. We expect provenance to matter when repeated dances amplify unreliable ratings. Longer routes and higher thresholds can constrain that benefit even when the site ranking is correct.
+### Construct validity
 
-The model assumes reliable origin tags and a coordinated dispatch, whereas natural scouts use private visits and social signals asynchronously. A validation experiment would place instrumented nest boxes along routes of graded duration and randomize which route leads to the superior box. Video tracking would link dance sequences to founding inspections and record distinct simultaneous arrivals. Held-out swarms would test whether origin counts improve ranking at comparable packet volume and whether independently measured route and dwell times predict timely physical quorum.
+Both studies operationalise collective success with synthetic scores rather than biological fitness. Study I's primary outcome requires the chosen site to be the true superior one and to reach a physical occupancy threshold by a dispatch deadline; it combines ranking accuracy and access timing into one binary endpoint. This is useful for asking whether provenance matters through timing, but a real swarm may value speed, accuracy and travel expenditure differently, and an incorrect dispatch that fills quickly is scored as a full shortfall while a correct dispatch that misses quorum is separated only in the recovery endpoint. The fixture simulator's local rule uses a marginal heuristic uncertainty rather than a joint posterior over correlated ratings, and both fixture and closed-loop policies use fixed route penalties and tie-breaking. Study II's score is expected nectar loss relative to a fully informed allocation with fixed exploration and no depletion, communication feedback or load-dependent sampling. Its retention factor is a modelling device for recency, not an estimate of honeybee memory decay; different parameterisations could produce different relative gains. The provenance arm observes lineage and inspection tags that natural scouts may not access, and the model does not represent how a scout could learn or infer them.
 
-### Paired estimates
+### Statistical validity
 
-The comparator is packet mean. The proposed rule is origin mean. The score measures fraction of swarms with timely quorum at superior site, with higher scores preferred. The difference subtracts the comparator from the proposed rule. The last column counts identical scores.
+All uncertainty intervals are paired Monte Carlo standard errors for the specified synthetic generators. They do not include uncertainty about the real population, simulator misspecification, parameter uncertainty or measurement error. Within each study, mechanism, stress and restored settings reuse labels, though development uses separate seeds; contrasts across shared-label settings are dependent and marginal standard errors cannot be subtracted. The prospective and validation samples are separate from each other and from the original paired studies, but all are synthetic; agreement across them is not independent empirical corroboration. The posterior predictive win probabilities use symmetric beta priors, and the reported sensitivity check changes the shape from 1/2 to 1; this addresses prior sensitivity only weakly. Many comparisons in the results are exploratory and were chosen after examining registered outcomes: the site-access factorial, the quorum-threshold extension, the two-factor grids, the omission counts and the optional sensing fee sweep. We did not correct for multiplicity, and finite-simulation ties leave open differences on unobserved histories. Single-factor restorations change one parameter at the stressed values of all others; the effect can differ at another point in the model, and the small quorum restoration contrast is compatible with both timing effects and sampling noise.
 
-| Setting | Worlds | Comparator | Proposed | Difference | Paired SE | Ties |
-|:---|---:|---:|---:|---:|---:|---:|
-| Development | 64 | 0.8594 | 0.8438 | -0.01562 | 0.01562 | 60 |
-| Mechanism | 128 | 0.8555 | 0.8945 | 0.03906 | 0.01426 | 114 |
-| Stress | 128 | 0.6348 | 0.6855 | 0.05078 | 0.01496 | 106 |
+### Internal validity and implementation fidelity
 
-Under stress the mean favors the proposed rule. The proposed rule improves the score in 19 stress worlds and worsens it in 3. Stored decision records differ in 22 worlds. The recovery measure is defined as follows. Mean fraction of the required superior-site quorum missing by the dispatch deadline. Its stress means are 0.2132 for the comparator and 0.1533 for the proposal.
+Implementation fidelity is supported by independent event readers, a second generator and evaluator, deterministic replays, a round-trip binding between declared settings and executable studies, and separate JAX and RxInfer computations of paired moments and predictive probabilities [@jaxteam; @bagaev2023]. Those checks test that the implemented code matches its stated assumptions; they do not test whether the assumptions match natural colonies. Conditional Lean theorems verify identities for event ordering, precision, quorum-boundary success and regret direction, and the arrival census exhausts constructed binary assignments, but a valid proof can coexist with an incorrect model or an omitted causal dependency. A GNN graph can bind parameters and declared observation roles while still omitting a mechanism [@gnnsoftware; @ontologyvfive]. The paired comparisons hold the action formula and travel cap fixed across focal rules, but changing a policy changes the sequence of events, contacts and opportunity draws; matching base seeds does not make all intermediate histories identical. The closed-loop held-out regime changes copy amplification, lineage variance and route asymmetry jointly, so its near-zero contrast cannot isolate which factor offsets the development result.
 
-Known origin tags and one coordinated dispatch simplify asynchronous recruitment.
+### External validity and simulation-to-field boundary
 
-## Adaptive allocation following turnover in nectar supply
+No field data are used to fit, calibrate or validate either study. Time appears in abstract ticks, cross-site quality gaps are fixed, colony size is fixed, and spatial geometry is reduced to two sites with scalar travel times. There is no conversion from simulated ticks to field minutes, no realistic distribution of nest cavities, no heterogeneous colony size or threshold, and no observation error on origin tags. Study II omits patch depletion, floral dynamics, forager learning and communication among foragers. The optional sensing control is a binary-state logarithmic-loss calculation in nats and does not represent nest choice or foraging yield. Field observations distinguish attendance, dance signaling and preparation for departure [@seeley2004quorum; @seeley2003choosing], so any claim about actual colony performance requires independent behavioural measurement and held-out colonies. The simulation results therefore function as a formal stress test of mechanisms and an aid to designing informative experiments, not as evidence of how real swarms behave.
 
-A patch that has rewarded many consecutive trips can retain a high estimated value after its nectar supply changes. We ask whether discounting older returns allows a foraging cohort to reallocate more quickly to the new rich patch. This study concerns ongoing food collection with patch-specific sampling and adjustable allocation each interval. Site choice and physical quorum do not enter the decision criterion.
+### Data dependencies and claim boundaries
 
-Two patches offer different probabilities of a unit nectar load. The identity of the richer patch reverses at a hidden interval drawn around a nominal turnover time. Independent sentinel trips provide one potentially missing binary return per patch and interval. Their outcomes become visible only in the next interval. Both policies have access to the same time-ordered sentinel outcomes and no access to the reward probabilities. For patch $i$, let $I_{i,t}$ identify an observed return and $R_{i,t}$ give its unit load, with $R_{i,t}=0$ when missing. The discounted reward estimate is
+The evidence files bind distinct samples: fixture controls, earlier paired studies, independent validation and prospective public replication have separate draw records and must not be pooled. The public repository preserves a dated reservation record and the preregistered protocol commit; the preprint DOI identifies this released document and does not imply peer review or external replication. The Lean results are conditional statements, the matching executable checks test their boundaries on constructed examples, and the optional report-market pricing is a separate finite calculation [@blackwell1953]. Claims in this paper are therefore restricted to the stated synthetic models and samples. Where the evidence is equivocal—such as the near-zero held-out provenance contrast, most quorum ties, exploratory interactions and the tension between travel cost and better-site wins—those limits are part of the result rather than details to be averaged away.
 
-$$
-\widehat q_{i,t}=\frac{1/2+\sum_{s<t}\lambda^{t-1-s}I_{i,s}R_{i,s}}
-{1+\sum_{s<t}\lambda^{t-1-s}I_{i,s}}.
-$$ {#eq:mf806bf21a018}
+## Implications and next tests
 
-The comparator sets $\lambda=1$ and the adaptive policy retains less than one. Each gives most of its foraging effort to the higher estimated value and retains a fixed fraction at the other patch. We compare expected nectar foregone relative to a fully informed allocation. Early recovery uses the first six intervals from turnover. Discounting should reduce the influence of obsolete returns after turnover. When sentinel outcomes are scarce, a weak prior may dominate before enough new evidence accumulates, and discounting may increase allocation variance in stable periods.
+The provenance result suggests a concrete, falsifiable field experiment. Mark founders and later visitors at instrumented nest boxes, record founding inspections and subsequent dance circuits with timestamps, and independently randomize route duration to the superior box across paired swarms. Before observing flight outcomes, score the predicted superior site and the time to sustained physical occupancy at that site. Then compare models using (i) raw packet counts, (ii) distinct marked founding visits, and (iii) observed stop signals and inhibition, on held-out colonies and held-out route contrasts. If counting distinct visits improves ranking and quorum calibration at comparable packet volume and survives conditioning on measured stop signals and trip time, the provenance mechanism gains support. If the distinct-visit advantage vanishes after conditioning on inhibition and trip time, or appears only in one colony or one route regime, the copy explanation loses support. Because a marked visitor can inspect a site more than once, visitor identity alone is insufficient; the analysis should use visits with complete departure and return histories and prespecify how partial histories are censored. Calibration of predicted inspection differences and observed unique-quorum frequencies on held-out colonies is a stronger test than a single mean contrast.
 
-Reward probabilities and sentinel sampling are unaffected by the allocation, so patch depletion and communication feedback are absent. A validation study would instrument two feeders with matched routes and independently vary the timing of a concentration reversal and the sentinel sample schedule. Individual returns, feeder visits and load measurements would establish sampling delay and realized nectar yield. Parameters estimated from training colonies would be held fixed to test predicted allocation over time in separate colonies.
+The foraging result implies a second test that separates clock-based decay from encounter-driven updating. Use paired feeders with matched routes, introduce a timed concentration reversal, and independently vary sentinel sampling while recording attempted visits as well as successful observed returns. Align records by independently measured reward changes, then compare reallocation after the same number of fresh returns. A benefit that tracks elapsed time alone favors a clock-based decay rule; a benefit that tracks the arrival of fresh samples favors an update driven by encounters. Hold out whole colony sessions so shared experience cannot appear in both calibration and evaluation, and test whether detection of a changed feeder depends on load; if missingness is load-dependent, the independent-missingness assumption fails and must be modelled before interpreting memory length. Measuring depletion and multiple feeders would then test how far the no-feedback regret result extends.
 
-### Paired estimates
+For simulation, the next tests are equally specific. Vary colony size, quorum thresholds and lineage number independently rather than crossing them in a single held-out regime; add noisy or unobservable origin tags and recognition-error controls to provenance policies; compare continuous route and dwell distributions with the current fixed values; and add depletion, multi-patch choice and communication feedback to the foraging model. A preregistered multi-simulator robustness suite would test whether the direction of both advantages survives structural changes, report calibration against empirical field data where available, and treat exploratory interactions and omission diagnostics as inputs to design rather than as confirmation. Finally, a direct test of alternative action rules under the same information boundary would distinguish whether provenance helps through better estimation, through different booking decisions, or through altered stop and revisit behaviour.
 
-The comparator is cumulative returns. The proposed rule is discounted returns. The score measures nectar units foregone per interval, with lower scores preferred. The difference subtracts the comparator from the proposed rule. The last column counts identical scores.
+## Conclusion
 
-| Setting | Worlds | Comparator | Proposed | Difference | Paired SE | Ties |
-|:---|---:|---:|---:|---:|---:|---:|
-| Development | 64 | 1.972 | 1.043 | -0.929 | 0.03625 | 0 |
-| Mechanism | 128 | 1.863 | 1.075 | -0.7871 | 0.03225 | 0 |
-| Stress | 128 | 1.487 | 1.025 | -0.4614 | 0.0314 | 3 |
-
-Under stress the mean favors the proposed rule. The proposed rule improves the score in 115 stress worlds and worsens it in 10. Stored decision records differ in 128 worlds. The recovery measure is defined as follows. Mean allocation regret over the first six intervals beginning at turnover. Its stress means are 2.479 for the comparator and 1.617 for the proposal.
-
-Sentinel exploration and expected patch yields omit depletion feedback and dance dynamics.
-
-## Interpreting the contrasts
-
-In [@fig:paired], a positive value favors the proposed policy after orienting each outcome to its preferred direction. Intervals describe Monte Carlo uncertainty under each specified generator. Reusing a seed across settings need not preserve every draw when program branches change. The intervals do not address model misspecification, repeated comparisons or uncertainty about real population parameters. A tie in a finite simulation leaves open differences on other histories.
-
-![Squares show the original 128 pairs and circles the 512 new pairs. Whiskers extend 1.96 paired standard errors either side of each mean. Panels use different units.](figures/paired.png){#fig:paired width=100% fig-alt="Original and independently generated estimates under mechanism and stress. Positive differences favor the proposed rule."}
-
-## How the advantage changes under stress
-
-A score improvement counts as a win. We estimate the chance of a decisive pair and, conditional on a difference, the chance of a win. Both probabilities have independent symmetric beta priors with half-unit shapes. The table gives the posterior predictive probability of a win in a fresh simulation under each setting. When every pair ties, the conditional win probability stays at its prior.
-
-For the magnitude comparison we orient each score difference $g$ so positive favors the proposal. We keep the same seed label $i$ across the two settings and calculate
-
-$$
-s_i=g_{i,\mathrm{stress}}-g_{i,\mathrm{mechanism}}.
-$$ {#eq:md0883ca386be}
-
-Shift is the mean of these changes in each study’s own score units. SD is the posterior standard deviation of the mean under uniform simplex weights on the observed seed labels. It describes sensitivity to their relative weights and cannot capture outcomes absent from the simulations.
-
-| Study | Mechanism | Stress | Shift | SD |
-|:---|---:|---:|---:|---:|
-| Quorum | 0.09367 | 0.1479 | 0.01172 | 0.008962 |
-| Foraging | 0.9691 | 0.8918 | −0.3257 | 0.0362 |
-
-The two endpoints react differently. Distinguishing recruitment origins helps somewhat more often under stress, yet most quorum comparisons still tie. The foraging advantage narrows when the rich patch moves. Colony-level validation should record scout identity and patch returns on a common clock so that repeated reports can be separated from repeated visits.
-
-JAX computes the paired moments and predictive probabilities [@jaxteam]. RxInfer independently fits both probability factors [@bagaev2023]. Both use the same outcome records. Agreement checks the computations, while the simulation assumptions require separate validation.
-
-# Independent validation
-
-Deduplication changed the quorum outcome in a minority of worlds. Rapid forgetting remained beneficial under turnover, although missed returns reduced its advantage. In the following table, study I measures successful quorum fraction and study II measures nectar loss per interval. A positive gain favors the proposed policy. Each row has 512 paired comparisons. SE denotes the Monte Carlo standard error.
-
-| Study and setting | Gain | SE | Wins | Ties | Losses |
-|:---|---:|---:|---:|---:|---:|
-| I · mechanism | 0.04102 | 0.008211 | 58 | 438 | 16 |
-| I · stress | 0.04321 | 0.007249 | 72 | 420 | 20 |
-| II · mechanism | 0.7893 | 0.01591 | 497 | 4 | 11 |
-| II · stress | 0.4479 | 0.01511 | 442 | 22 | 48 |
-
-## Study I. Copied recruitment and physical quorum
-
-Dispersing scouts among five nearby nest boxes delayed worker piping and swarm departure relative to a single box in paired trials [@seeley2004quorum]. That manipulation concerns the concentration of scouts at a cavity. Here copied reports can change the dispatch choice, while travel and residence times determine whether enough scouts are simultaneously present after dispatch.
-
-Separating the quality of a decision from the timing of arrivals clarifies what a missed quorum means. The independent evaluator records two events per scout, arrival and departure. It sums their signed changes at a common time before updating peak occupancy, so a departure at the instant another scout arrives cannot inflate the peak. A correct dispatch that misses quorum contributes to a separate access failure rate. An incorrect dispatch contributes a full shortfall even when the inferior site fills quickly.
-
-The independent generator preserves the founders’ reports and each scout’s hesitation across access and quorum treatments. A development check increases the number of identical reports from one founding inspection while holding travel fixed. It records how often the packet rule changes dispatch and checks that grouping by origin preserves the original choice. This invariance relies on accurate inspection identity. Repeated visits that supply new information would violate the copying assumption.
-
-A prospective test would annotate founding visits, dance repetitions and time-stamped occupancy independently. Estimate travel and dwell distributions on separate swarms, then assess the dispatch and access errors on held-out swarms with unequal travel times.
-
-Stress changed the mean gain by 0.002197 (paired SE 0.004182). The complete policy outputs differed in 74 mechanism worlds and 92 stress worlds. The recovery endpoint was mean fraction of the required superior-site quorum missing by the dispatch deadline. Its proposed-minus-comparator contrast was -0.04102 under the mechanism and -0.04924 under stress.
-
-Changing the symmetric beta shape from one half to one changed the predicted probability of a stress win from 0.1406 to 0.1405.
-
-## Study II. Adaptive foraging under patch turnover
-
-Seeley and colleagues related changes in nectar profitability to both recruitment and abandonment of food sources [@seeley1991nectar]. Those two processes can change the apparent speed of reallocation even if individual memory remains fixed. The sentinel design holds sampling independent of recruitment to isolate the effect of discounting past returns.
-
-A sentinel flight samples the patch at departure, and the compartment for the next interval receives the result. The generator separates load variability from the chance that an observer records a return. Within each matched development example, changing the observation rate therefore leaves the underlying loads fixed. The evaluation charges the fraction of the cohort sent to the poorer patch times the current reward gap and the size of the cohort.
-
-The development calculation holds the reversal time fixed and compares complete observation, partial observation and total loss of sentinel reports. As a check on the recursive policy, it reconstructs each patch estimate directly from all available past reports, including the decay during missing intervals. A numerical tie can depend on summation order. The check compares the direction of preference only when the direct estimates differ by more than one trillionth.
-
-An empirical test would change the reward at paired feeders and record both attempted visits and observed returns. Hold out entire colony sessions and compare the first six intervals of resource loss. Detection that depends on nectar load would invalidate the independent missingness assumption and should be measured before interpreting differences in memory length.
-
-Stress changed the mean gain by -0.3414 (paired SE 0.01625). The complete policy outputs differed in 510 mechanism worlds and 509 stress worlds. The recovery endpoint was mean allocation regret over the first six intervals beginning at turnover. Its proposed-minus-comparator contrast was -1.302 under the mechanism and -0.8258 under stress.
-
-Changing the symmetric beta shape from one half to one changed the predicted probability of a stress win from 0.8617 to 0.8601.
-
-# Prospective replication and sensitivity
-
-We committed each protocol and the executable scoring rules to the public repository before drawing any labels for this replication. We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value. It shares that label and contributes no extra independent observation.
-
-The primary estimate is the mean gain under stress. A positive gain favors the proposed policy in the study’s own units. Write $g_i(s)$ for the signed gain on label $i$ in setting $s$. If $r$ restores a single factor of the stress setting $s$, the paired sensitivity estimate and its Monte Carlo standard error are
-
-$$
-d_i = g_i(r)-g_i(s), \qquad
-\bar d=\frac{1}{n}\sum_i d_i, \qquad
-\mathrm{SE}(\bar d)=\sqrt{\frac{\sum_i(d_i-\bar d)^2}{n(n-1)}}.
-$$ {#eq:pairedrestore}
-
-The effect in [@eq:pairedrestore] measures how the policy comparison changes. A positive value can arise even when both policies deteriorate. Parentheses below give paired standard errors. A tie means equal utility on one label. The last column counts ties on which the full reference outputs differ, including differences in reported probabilities.
-
-## Copied recruitment and physical quorum
-
-Will faster departures restore the value of counting independent inspections when access constrains the quorum? The diagnostic changes `hesitation` from 5 to 3. We measure gain in fraction of swarms with timely quorum at superior site.
-
-| Setting | Gain (SE) | Wins | Ties | Losses | Changed ties |
-|:---|---:|---:|---:|---:|---:|
-| Mechanism | 0.02539 (0.008671) | 53 | 432 | 27 | 0 |
-| Stress | 0.02563 (0.00703) | 65 | 419 | 28 | 0 |
-| Restored | 0.03271 (0.008698) | 65 | 419 | 28 | 0 |
-
-Stress minus mechanism was 0.0002441 (0.004038). Restoration minus stress was 0.00708 (0.002885). The recovery endpoint was mean fraction of the required superior-site quorum missing by the dispatch deadline. Its stress difference, proposed minus baseline, was −0.03345 (0.008668).
-
-In the fresh swarms, both policies often reached the same decision. Reducing hesitation made origin weighting somewhat more valuable. The remaining failures are compatible with poorly timed arrivals even when the site ranking is sound.
-
-**Decision boundary.** With scout times and dispatch held fixed, lowering the quorum changes success exactly when dispatch is correct and peak occupancy reaches the lower threshold but falls short of the higher one.
-
-## Adaptive foraging under patch turnover
-
-Does a higher chance of fresh sampling shorten the loss after a patch change? The diagnostic changes `sampling` from 0.62 to 0.86. We measure gain in nectar units foregone per interval.
-
-| Setting | Gain (SE) | Wins | Ties | Losses | Changed ties |
-|:---|---:|---:|---:|---:|---:|
-| Mechanism | 0.7674 (0.01616) | 494 | 3 | 15 | 3 |
-| Stress | 0.4573 (0.01499) | 455 | 10 | 47 | 10 |
-| Restored | 0.4869 (0.01401) | 464 | 9 | 39 | 8 |
-
-Stress minus mechanism was −0.31 (0.01697). Restoration minus stress was 0.02953 (0.01182). The recovery endpoint was mean allocation regret over the first six intervals beginning at turnover. Its stress difference, proposed minus baseline, was −0.8127 (0.02995).
-
-Restoring sampling recovered only part of the difference between settings. Even frequent observations can mislead when an old patch keeps contributing to a cumulative return. A field comparison would need timestamps for failed visits as well as successful ones.
-
-**Decision boundary.** For one interval, shifting a positive share toward a patch reduces regret exactly when its reward exceeds the other patch’s reward. After a reward reversal the same shift increases regret.
-
-## Limits of the comparison
-
-The two studies use different labels. The three settings within a study reuse labels, and the paired errors preserve this dependence. The restoration changes one parameter at the stressed values of all others. Its effect can differ at another point in the model. The Lean results establish conditional statements. The matching executable checks test their boundaries on constructed examples. Neither step establishes that the assumed data-generating process holds in the field.
-
-
-# Exploratory sensitivity of the comparisons
-
-We chose the following diagnostics after examining the registered outcomes. All calculations reuse the public labels. The comparisons describe what happens inside the simulators and supply no independent replication.
-
-## Changing two assumptions together
-
-Write $g_i(a,b)$ for the oriented gain on label $i$. The registered parameter moves from the stressed value $a_0$ to the restored value $a_1$. We repeat that comparison after changing a second parameter from $b_0$ to $b_1$. For each label we calculate
-
-$$
-I_i = [g_i(a_1,b_1)-g_i(a_0,b_1)]-[g_i(a_1,b_0)-g_i(a_0,b_0)].
-$$ {#eq:twofactors}
-
-The interaction in [@eq:twofactors] has the units of gain. We average it over 512 labels and calculate the standard error from the paired interactions. A small interaction can coexist with different gains throughout the grid. In a sequential simulation the same random stream can yield a different event sequence after the first parameter change.
-
-## Timely quorum
-
-Does reducing the high quorum by one scout make earlier departures consequential?
-
-The proposal `origin_mean` competes with `packet_mean`. Gain is measured in fraction of swarms with timely quorum at superior site. The two gain columns vary `quorum_high`.
-
-| Hesitation | Original 6, gain (SE) | Alternate 5, gain (SE) |
-| --- | --- | --- |
-| 5 | 0.025635 (0.0070297) | 0.031982 (0.0085689) |
-| 4 | 0.031982 (0.0080069) | 0.033936 (0.00897) |
-| 3 | 0.032715 (0.0086984) | 0.035645 (0.0092036) |
-
-The original endpoint change was 0.0070801 (0.0028849). The alternative change was 0.0036621 (0.0016313). Their paired interaction was **-0.003418 (0.0026728)** in the same units.
-
-At the original setting of the second parameter, moving between endpoints changed the released observations for 0 labels, the pair of policy outputs for 0 and the pair of scores for 218. The gain changed for 48 labels. The winning policy switched strictly for 0. A policy output can include a probability even when the terminal action stays the same.
-
-Earlier departures alter realized occupancy even when both policies emit exactly the same records as before. Changing the quorum from six to five scouts roughly halves the endpoint contrast. A field test would need arrival times and physical occupancy separately from inspection messages.
-
-## Nectar saved per interval
-
-Does longer memory blunt the benefit of extra sampling after turnover?
-
-The proposal `discounted_returns` competes with `cumulative_returns`. Gain is measured in nectar units foregone per interval. The two gain columns vary `retention`.
-
-| Sampling | Original 0.73, gain (SE) | Alternate 0.9, gain (SE) |
-| --- | --- | --- |
-| 0.62 | 0.45733 (0.014987) | 0.32929 (0.011217) |
-| 0.68 | 0.4709 (0.015112) | 0.33935 (0.01105) |
-| 0.74 | 0.47447 (0.014581) | 0.34234 (0.011197) |
-| 0.8 | 0.47746 (0.0142) | 0.34708 (0.011163) |
-| 0.86 | 0.48686 (0.014006) | 0.35882 (0.010692) |
-
-The original endpoint change was 0.029531 (0.011818). The alternative change was 0.029531 (0.0098257). Their paired interaction was **0 (0.0078773)** in the same units.
-
-At the original setting of the second parameter, moving between endpoints changed the released observations for 512 labels, the pair of policy outputs for 494 and the pair of scores for 484. The gain changed for 469 labels. The winning policy switched strictly for 35. A policy output can include a probability even when the terminal action stays the same.
-
-Increasing sampling helps discounted returns at both memory settings. Longer retention reduces the advantage at every sampled rate, yet the two endpoint slopes agree to display precision. The intermediate gains differ. Sampling and forgetting cannot be estimated from a single endpoint difference.
-
-The two cover panels show these gains in their respective units. Bars represent one paired standard error within a cell. A line joins evaluated settings to guide the eye. It does not specify an interpolation law.
-
-## What is recovery worth?
-
-Let $g$ denote mean gain and $r$ the proposed policy’s mean recovery loss minus the baseline’s. A nonnegative weight $t$ converts recovery units into score units. For this hypothetical tradeoff,
-
-$$
-U(t)=g-tr,\qquad
-(\forall t\geq 0,\ U(t)>0)\ \Longleftrightarrow\ (g>0\ \land\ r\leq 0).
-$$ {#eq:recoverysign}
-
-The equivalence in [@eq:recoverysign] follows by testing zero and allowing arbitrarily large weights. Recovery may already contribute to the primary score. The weight measures an additional preference and needs a separate justification before practical use.
-
-## How concentrated is a strict lead?
-
-Orient individual contributions $x_i$ toward the leading arm. For any threshold $z\geq 0$, removing a set $D$ of at most $k$ labels discards a total bounded by
-
-$$
-\sum_{i\in D} x_i\ \leq\ kz+\sum_i\max(0,x_i-z).
-$$ {#eq:omitpairs}
-
-Each term is at most its capped part plus the positive excess. Sorting contributions from largest to smallest attains the worst removal. We report the smallest prefix that can erase the lead while retaining at least one label. A zero denotes an initial tie. If every pair favors one policy, no such prefix exists. The bound in [@eq:omitpairs] holds regardless of the probability that a particular pair goes missing.
-
-| Setting | Study I omissions | Study II omissions |
-|:---|---:|---:|
-| Mechanism | 26 | 474 |
-| Stress | 27 | 388 |
-| Restored | 34 | 417 |
-
-In the mechanism setting, removing the 26 most favorable swarms erases the quorum advantage. Erasing the allocation advantage requires 474 selected omissions. The two scores have different units, but each sensitivity calculation uses 512 pairs. The difference shows how strongly the first result depends on a small set of favorable outcomes.
-
-The accompanying Lean development proves the conditional inequalities and checks recorded comparisons. The proofs do not establish field validity or the appropriateness of any recovery weight.
-
-## What travel and recruitment can each explain
-
-Counting inspection origins removes one source of dependence in the simulated ratings. A real swarm has another route to the same outcome. Scouts can direct stop signals toward supporters of a competing site [@seeley2012stop]. A decline in repeated recruitment could therefore reflect cross-inhibition even if no scout recognizes two dances as copies. The distinction matters here because a better ranking still has to produce enough simultaneous visitors before the deadline.
-
-A prospective comparison could pair time-stamped dance records with independent counts at candidate sites. Fix the prediction time before inspecting outcomes. For each swarm, score the predicted superior site first, then the time to sustained occupancy at that site. Compare models using packet count, distinct marked visitors, and observed stop signals. A marked visitor can inspect a site more than once, so visitor identity alone cannot define a founding inspection. Repeat the analysis on visits with complete departure and return histories. If the distinct-visit advantage vanishes after conditioning on inhibition and trip time in held-out swarms, the copy explanation loses support.
-
-Patch turnover gives a different test. Rapid reallocation can follow more frequent encounters with the changed patch even when the weight on each return is constant. Align foraging records by independently measured changes in reward and compare reallocations after the same number of fresh returns. A benefit that tracks elapsed time alone favors a clock-based decay rule. A benefit that follows the arrival of new samples favors an update driven by encounters. Hold out whole colonies so shared experience cannot appear in both calibration and evaluation.
+Across two paired synthetic studies, counting each founding inspection once and discounting older nectar returns both improve collective outcomes under stress, but the evidence is modest, setting-dependent and strictly bounded. Provenance-aware recruitment improves the fraction of timely quorums at the superior site on average while leaving most paired quorums tied, and its advantage depends on physical timing and route asymmetry; recency discounting saves nectar after patch turnover, with a smaller advantage when fresh sampling is scarce. Formal identities and independent executable checks clarify the boundaries of event ordering, quorum thresholds and regret direction, and the model–experiment pairing exposes what simulated data cannot decide. The next useful step is not a stronger claim from the same simulators, but field experiments that mark founding visits, randomize access, time reward changes and hold out colonies to test whether real colonies use provenance and recency in the ways these models isolate.
