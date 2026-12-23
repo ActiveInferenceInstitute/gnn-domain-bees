@@ -1,5 +1,5 @@
 {
-  "source_sha256": "ac2b805178519554908f1f75a18f117f1c192d9c2077b077ca59aeb57cf815e0",
+  "source_sha256": "4df58e6c1af953b10cebf6ea0b6a8af256c945125c24aca5d16bac742ec1e5e7",
   "formal_blocks": {
     "prop:swarm-v2-batch": "Proposition 1",
     "def:effective-endorsement": "Definition 1",
@@ -16,8 +16,9 @@
   "domain_proof_sha256": "8c1958d34d99e0cc3c9edb40296e7b13dc3caa5bdd281b4423af1c50d90c1d6f",
   "market_sha256": "364aa5051e9a89e73804cdb2759659bcbdad868f187493174eb95dccef8d783d",
   "integration_sha256": "edb6bcd36d6ba0e91de3223ed3b1a56d9be4d4a50e04913b420a19eb46fa0564",
-  "offline_sha256": "d94ae6a0d05a845cf388f0bbac188e8a5b612e75dc9121b351be6fcc1b2f4813",
+  "offline_sha256": "5be0e7482a60c84254212f8ec9609d7a7c943ddfbbc2fead17d0cd7d07ca94a6",
   "figures": 11,
+  "pages": 37,
   "mathml": 147,
   "numbered_equations": {
     "mc22b3da153cc": "1",
@@ -44,8 +45,8 @@
   "model_study_sha256": "ab1a6369ed49fe04c9d6a4f52152fafec8536a5e1b8a87ab8e49be223e642630",
   "acquisition_sha256": "9647db51498d15698a9731a654e9e2cf22eebc6346bed64677a3f81a09425e0e",
   "internal_links": 136,
-  "commit": "65a70b83a8d9a8114843ac706f338a830e43f2d8",
-  "pdf_sha256": "1931e362ef5c4a8bad4b7ec96e369e441d779bab4db9e4fba4a8c9ab6841315b",
+  "commit": "4ad87d15a232e4c57e3bcdfc8886e1b973c759c4",
+  "pdf_sha256": "8f9f127ead21d03c41946f5a5e5a087cfbc002862d7455c0416258f73d9b1e18",
   "pilot_sha256": "1faed7d5d5ec3e3064f30c2fbf11726294d7b16215ce501fe5efa3bf010dfab5",
   "robustness_sha256": "b70b778746f0364a3c1ea6326a410b27da93e9514b338ae88c3cae688bd5f379"
 }
