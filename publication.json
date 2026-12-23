@@ -1,5 +1,5 @@
 {
-  "alt": "Graphical abstract. Headline: Count each inspection once; discount old returns. Left: schematics of Study I nest choice (origin rule and physical quorum) and Study II foraging (hidden patch turnover and discounted sentinel returns). Right: paired mean gains across 512 synthetic worlds per study with 95% intervals: Study I timely quorum (fraction of swarms) stress +0.0256 (paired SE 0.0070), restored +0.0327 (SE 0.0087); Study II nectar saved per interval stress +0.4573 (SE 0.0150), restored +0.4869 (SE 0.0140). Scope: synthetic paired simulations, not field data; DOI 10.5281/zenodo.25247832.",
+  "alt": "Graphical abstract. Headline: Count each inspection once; discount old returns. Left: schematics of Study I nest choice (origin rule and physical quorum) and Study II foraging (hidden patch turnover and discounted sentinel returns). Right: paired mean gains across 512 synthetic worlds per study with 95% intervals: Study I timely quorum (fraction of swarms) stress +0.0256 (paired SE 0.0070), restored +0.0327 (SE 0.0087); Study II nectar saved per interval stress +0.4573 (SE 0.0150), restored +0.4869 (SE 0.0140). Scope: synthetic paired simulations, not field data; DOI 10.5281/zenodo.25581147.",
   "category": "Collective decisions",
   "components": {
     "exploratory/sensitivity.py": "1e7726c59541be79ebec419bbbd59df39bccbdf819036d1bc55d5644037a3348",
@@ -8,13 +8,21 @@
     "scripts/offline.py": "5a5002992a1d20e20882448c9fc0f60f8c7fc4467763f6e382a8575f2961a68c",
     "tests/test_publication.py": "1fe0d8475ed7c2ebd2cd321da5c8ed833a7c18a3946426613899b148a31153ec"
   },
-  "doi": "10.5281/zenodo.25247832",
+  "concept_doi": "10.5281/zenodo.25247831",
+  "conceptrecid": "25247831",
+  "doi": "10.5281/zenodo.25581147",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-bees/releases/tag/v2026.12.23",
   "heading": "Count each inspection once; discount old returns",
   "previous": "ff1523af155ee33794ff4730b8d67df30d98e027",
+  "publication_date": "2026-12-23",
+  "release_status": "published",
+  "release_tag": "v2026.12.23",
   "studies": [
     "Timely quorum",
     "Nectar saved per interval"
   ],
   "title": "Social evidence in honeybee nest choice and adaptive foraging",
-  "version": "2026.12.16"
+  "version": "2026.12.23",
+  "zenodo_record_id": "25581147",
+  "zenodo_record_url": "https://zenodo.org/records/25581147"
 }
