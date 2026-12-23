@@ -152,11 +152,16 @@ def create() -> None:
     labels = prepare()
     aux = (ROOT / "output/pdf/_combined_manuscript.aux").read_text()
     pdf_order = re.findall(r"\\newlabel\{eq:([^}]+)\}\{\{(\d+)\}", aux)
-    html_order = re.findall(r'<span id="eq:([^"]+)">\s*<math display="block".*?\\qquad\{\((\d+)\)\}</annotation>', body, re.S)
+    html_order = re.findall(r'<span id="eq:([^"]+)">\s*<math\b[^>]*display="block"[^>]*>.*?\\qquad\{\((\d+)\)\}</annotation>', body, re.S)
     expected = [(key, str(index)) for index, key in enumerate(labels, 1)]
     if pdf_order != expected or html_order != expected or not labels:
         raise ValueError(("Display numbering disagreement", expected, pdf_order, html_order))
     pdf = ROOT / "output/pdf" / (ROOT.name + "_combined.pdf")
+    info = subprocess.check_output(["pdfinfo", str(pdf)], text=True)
+    match = re.search(r"^Pages:\s+(\d+)\s*$", info, re.M)
+    if match is None:
+        raise ValueError("Missing PDF page count")
+    pages = int(match.group(1))
     printed = subprocess.check_output(["pdftotext", "-layout", str(pdf), "-"], text=True)
     cover = printed.split("\f")[0]
     for field in (author["name"], author["affiliation"], contact, orcid, "DOI: " + status):
@@ -184,12 +189,14 @@ def create() -> None:
     a = Audit()
     a.feed(body)
     missing = a.links - a.labels - {""}
+    registry = json.loads((PAPER / "figures/figure_registry.json").read_bytes())["figures"]
+    expected_figures = len(registry) + 1  # registered figures plus the cover image
     if (
         missing
-        or a.figures != (9 if (ROOT / "domain.json").is_file() else 8)
+        or a.figures != expected_figures
         or re.search(r'@import|url\(\s*["\x27]?https?://', body)
     ):
-        raise ValueError((missing, a.figures))
+        raise ValueError((missing, a.figures, expected_figures))
     path = ROOT / "output/offline.html"
     path.write_text(body)
     data = {
@@ -204,6 +211,7 @@ def create() -> None:
         "integration_sha256": digest(ROOT / "evidence/integration.json"),
         "offline_sha256": digest(path),
         "figures": a.figures,
+        "pages": pages,
         "mathml": a.maths,
         "numbered_equations": dict(expected),
         "contact": contact,
