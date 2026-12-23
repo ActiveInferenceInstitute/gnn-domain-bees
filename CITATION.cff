@@ -8,6 +8,10 @@ license: Apache-2.0
 version: 2026.12.23
 abstract: Repeated dance reports may trace back to a single inspection. A returning forager, by contrast, can supply new evidence that an old patch has lost value. We tested how these two forms of recruitment should influence action in separate synthetic models. A preregistered replication used 512 fresh paired worlds per study. Under stress, counting distinct inspections improved the fraction of timely quorums at the superior site by 0.02563 (paired standard error 0.00703). Giving recent returns greater weight saved 0.4573 nectar units per interval (0.01499). Faster departures increased the first advantage only slightly. More frequent sampling recovered part of the second advantage lost under stress. The simulations distinguish uncertainty about where to go from the time needed to act on new information. They leave open how actual colonies recognize repeated visits.
 repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-bees
+identifiers:
+- type: url
+  value: https://www.alphaxiv.org/abs/2612.honeybee-social-evidence-nest-choice-foraging
+  description: alphaXiv AI Track discussion page
 date-released: '2026-12-23'
 preferred-citation:
   type: unpublished
