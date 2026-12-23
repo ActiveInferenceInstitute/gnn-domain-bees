@@ -1,15 +1,15 @@
 {
-  "alt": "Paired mean gains with standard errors for Timely quorum and Nectar saved per interval under two alternative settings.",
+  "alt": "Graphical abstract. Headline: Count each inspection once; discount old returns. Left: schematics of Study I nest choice (origin rule and physical quorum) and Study II foraging (hidden patch turnover and discounted sentinel returns). Right: paired mean gains across 512 synthetic worlds per study with 95% intervals: Study I timely quorum (fraction of swarms) stress +0.0256 (paired SE 0.0070), restored +0.0327 (SE 0.0087); Study II nectar saved per interval stress +0.4573 (SE 0.0150), restored +0.4869 (SE 0.0140). Scope: synthetic paired simulations, not field data; DOI 10.5281/zenodo.25247832.",
   "category": "Collective decisions",
   "components": {
     "exploratory/sensitivity.py": "1e7726c59541be79ebec419bbbd59df39bccbdf819036d1bc55d5644037a3348",
     "exploratory/test_sensitivity.py": "3bdbfcad968819391d7af17ad84b6ae1a2a440446fa65263ec2ab86f2d77cbad",
-    "scripts/illustrate.py": "d5183970d444c825603165ce86693598905b2145feea901494482a5ac2e39eca",
-    "scripts/offline.py": "9ca981a87f091c9e172a5f0c33ffbf9ed24ba2fe72502eedcb7dd45635ab18ee",
-    "tests/test_publication.py": "dabb28a90cedaa53caf037f2c54b4944ecc5c9f6cde9bf586f43cfc4f5126a32"
+    "scripts/illustrate.py": "21b67c589d0c8e88d4cc19c5b282dcb026a1a382520c476604b79dd8c7f05636",
+    "scripts/offline.py": "5a5002992a1d20e20882448c9fc0f60f8c7fc4467763f6e382a8575f2961a68c",
+    "tests/test_publication.py": "1fe0d8475ed7c2ebd2cd321da5c8ed833a7c18a3946426613899b148a31153ec"
   },
   "doi": "10.5281/zenodo.25247832",
-  "heading": "Independent reports and changing rewards",
+  "heading": "Count each inspection once; discount old returns",
   "previous": "ff1523af155ee33794ff4730b8d67df30d98e027",
   "studies": [
     "Timely quorum",
