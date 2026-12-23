@@ -1122,14 +1122,14 @@ def make_design(plt) -> dict:
         fig.text(x + 0.016, 0.810, title, fontsize=9.6, color=WHITE, weight="bold", va="center")
         fig.text(x + 0.016, 0.756, textwrap.fill(question, 52), fontsize=9.8, color=INK,
                  weight="bold", va="top", linespacing=1.25)
-        y = 0.698
+        y = 0.706
         for header, body in lines:
             fig.text(x + 0.016, y, header, fontsize=9.4, color=color, weight="bold", va="top")
             wrapped = textwrap.fill(body, 62)
             fig.text(x + 0.016, y - 0.023, wrapped, fontsize=9.0, color=INK, va="top",
                      linespacing=1.20)
             nlines = len(wrapped.splitlines())
-            y -= 0.020 + 0.0178 * nlines + 0.008
+            y -= 0.020 + 0.0178 * nlines + 0.013
 
     p = DESIGN_P["parameters"]
     ps = DESIGN_P["settings"]
