@@ -71,7 +71,7 @@ Access the [public repository](https://github.com/ActiveInferenceInstitute/gnn-d
 
 The [registration commit](https://github.com/ActiveInferenceInstitute/gnn-domain-bees/tree/0cdc9b9859dafc9e378ee175272365c464363d1d) fixes both protocols. Run `sh run.sh round verify --all` to regenerate or verify the public paired ledgers. Select `--sample registered` for posterior inference. A separate JAX replay checks actions against the reference policy. RxInfer fits the decisive and conditional rates for each setting; a conditional rate with no decisive outcomes retains its prior.
 
-Use [the versioned source](https://github.com/ActiveInferenceInstitute/gnn-domain-bees/tree/v2026.12.16) to reproduce the figures. The `exploratory` directory records the additional analysis and its reuse of public labels. The [formal checks](https://github.com/ActiveInferenceInstitute/gnn-research/tree/v2026.12.16/formal/recovery-check) separate calculations on recorded scores from conditional statements proved in Lean. The earlier simulations retain their own labels, protocols and numerical checks.
+Use [the versioned source](https://github.com/ActiveInferenceInstitute/gnn-domain-bees/tree/v2026.12.23) to reproduce the figures. The `exploratory` directory records the additional analysis and its reuse of public labels. The [formal checks](https://github.com/ActiveInferenceInstitute/gnn-research/tree/v2026.12.23.1/formal/recovery-check) separate calculations on recorded scores from conditional statements proved in Lean. The earlier simulations retain their own labels, protocols and numerical checks.
 
 ## Authorship and AI assistance
 
