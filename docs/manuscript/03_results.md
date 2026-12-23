@@ -102,7 +102,7 @@ The four seed-17 fixture trajectories share base draws and are reported in [@tbl
 
 An independent event reader reproduced the terminal ticks, occupancy, travel costs and score from each tape. Relabeling the two physical sites reproduced the same terminal ticks and interchanged the winner counts over the test seed set, including at equal true quality.
 
-Across the 64 paired seeds of the seed-sensitivity analysis, [@tbl:sensitivity] counts terminal outcomes at each policy and shared-error fraction. Under count, ten better-site wins at $\rho=0$ changed to seven worse-site wins and three simultaneous quorums at $\rho=0.60$; four originally worse-site wins switched to the better site, giving a net change of −6 better-site wins out of 64 (paired SE 5.8 percentage points). Under local, two better-site wins changed to worse-site wins and no seed gained a better-site win, giving a net change of −2 out of 64 (paired SE 2.2 percentage points). [@fig:panel5] shows the outcome composition and these paired shifts with all terminal outcomes in the denominator.
+Across the 64 paired seeds of the seed-sensitivity analysis, [@tbl:sensitivity] counts terminal outcomes at each policy and shared-error fraction. Under count, ten better-site wins at $\rho=0$ changed to seven worse-site wins and three simultaneous quorums at $\rho=0.60$; four originally worse-site wins switched to the better site, giving a net change of −6 better-site wins out of 64. Under local, two better-site wins changed to worse-site wins and no seed gained a better-site win, giving a net change of −2 out of 64. [@fig:panel5] shows the outcome composition and these paired shifts, with percentage-point changes, paired standard errors and all terminal outcomes in the denominator.
 
 | Policy | $\rho$ | Better site | Worse site | Simultaneous | Deadline |
 |:--|--:|--:|--:|--:|--:|
@@ -113,7 +113,7 @@ Across the 64 paired seeds of the seed-sensitivity analysis, [@tbl:sensitivity] 
 
 : Paired seed sensitivity over 64 matched seeds. Each row counts all terminal outcomes; better-site selections use all 64 worlds as denominator. {#tbl:sensitivity}
 
-![Over 64 paired seeds, raising shared rating error from 0.00 to 0.60 changed unique better-site selections from 50 to 44 under count (paired Δ −9.4 percentage points, SE 5.8) and from 60 to 58 under local (Δ −3.1 percentage points, SE 2.2); all terminal outcomes remain in the denominator.](figures/panel-5.png){#fig:panel5 width=94% fig-alt="Stacked bars of terminal outcomes out of 64 paired worlds. Count rho 0.00: better 50, worse 14, simultaneous 0, deadline 0. Count rho 0.60: better 44, worse 17, simultaneous 3, deadline 0. Local rho 0.00: better 60, worse 4, simultaneous 0, deadline 0. Local rho 0.60: better 58, worse 6, simultaneous 0, deadline 0. Paired changes: count net -6 wins; local net -2 wins."}
+![Over 64 paired seeds, raising shared rating error from 0.00 to 0.60 changed unique better-site selections from 50 to 44 under count (net -6 wins) and from 60 to 58 under local (net -2 wins); all terminal outcomes remain in the denominator.](figures/panel-5.png){#fig:panel5 width=94% fig-alt="Stacked bars of terminal outcomes out of 64 paired worlds. Count rho 0.00: better 50, worse 14, simultaneous 0, deadline 0. Count rho 0.60: better 44, worse 17, simultaneous 3, deadline 0. Local rho 0.00: better 60, worse 4, simultaneous 0, deadline 0. Local rho 0.60: better 58, worse 6, simultaneous 0, deadline 0. Paired changes: count net -6 wins; local net -2 wins."}
 
 ## Access asymmetry, thresholds and event order
 

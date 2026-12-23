@@ -792,14 +792,12 @@ def make_panel5(plt) -> dict:
     fig.savefig(out, dpi=150, facecolor=WHITE)
     plt.close(fig)
     rgb_clean(out)
-    def pp(x):
-        return f"{100*x:+.1f}".replace("-", "−")
     caption = (
         f"Over 64 paired seeds, raising shared rating error from 0.00 to 0.60 changed unique better-site selections "
         f"from {ROBUST['panel']['values'][0]} to {ROBUST['panel']['values'][1]} under count "
-        f"(paired Δ {pp(stats['count'][0])} percentage points, SE {100*stats['count'][1]:.1f}) and from "
+        f"(net {transitions['count']['change_in_better']:+d} wins) and from "
         f"{ROBUST['panel']['values'][2]} to {ROBUST['panel']['values'][3]} under local "
-        f"(Δ {pp(stats['local'][0])} percentage points, SE {100*stats['local'][1]:.1f}); all terminal outcomes remain in the denominator."
+        f"(net {transitions['local']['change_in_better']:+d} wins); all terminal outcomes remain in the denominator."
     )
     alt = (
         f"Stacked bars of terminal outcomes out of 64 paired worlds. Count rho 0.00: better {counts[order[0]]['better']}, "

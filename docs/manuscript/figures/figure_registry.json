@@ -39,7 +39,7 @@
     },
     {
       "filename": "panel-5.png",
-      "caption": "Over 64 paired seeds, raising shared rating error from 0.00 to 0.60 changed unique better-site selections from 50 to 44 under count (paired Δ −9.4 percentage points, SE 5.8) and from 60 to 58 under local (Δ −3.1 percentage points, SE 2.2); all terminal outcomes remain in the denominator.",
+      "caption": "Over 64 paired seeds, raising shared rating error from 0.00 to 0.60 changed unique better-site selections from 50 to 44 under count (net -6 wins) and from 60 to 58 under local (net -2 wins); all terminal outcomes remain in the denominator.",
       "label": "fig:panel5",
       "metadata": {
         "alt_text": "Stacked bars of terminal outcomes out of 64 paired worlds. Count rho 0.00: better 50, worse 14, simultaneous 0, deadline 0. Count rho 0.60: better 44, worse 17, simultaneous 3, deadline 0. Local rho 0.00: better 60, worse 4, simultaneous 0, deadline 0. Local rho 0.60: better 58, worse 6, simultaneous 0, deadline 0. Paired changes: count net -6 wins; local net -2 wins."
