@@ -30,10 +30,11 @@ Both studies use paired synthetic worlds. Keep their units separate. Each policy
 
 ## Run the offline checks
 
-Use Python 3.14 or 3.15, Git and a POSIX shell. Run the commands from the repository root. Only execute trusted local study components.
+Use Python 3.14 or 3.15, Git and a POSIX shell. Run the commands from the repository root. Only execute trusted local study components. `sh run.sh check` also verifies the shared methods lock and that both evidence summaries match their ledgers.
 
 ```sh
 export PYTHON=python3.15
+python3.15 scripts/verify_methods.py
 sh run.sh quick
 sh run.sh check
 PYTHON=python3.14 sh run.sh check
@@ -41,9 +42,10 @@ PYTHON=python3.14 sh run.sh check
 
 ## Compare the same sample across engines
 
-Choose `primary` or `second` and specify the sample explicitly. The `historical` ledgers contain the original study runs. The `validation` ledgers use an independent generator and evaluator. The `registered` sample belongs to the subsequent public protocol. Run its full verification after the corresponding draw and evidence have been committed.
+Choose `primary` or `second` and specify the sample explicitly. The `historical` ledgers contain the original study runs. The `validation` ledgers use an independent generator and evaluator. The `registered` sample belongs to the subsequent public protocol. Run its full verification, including the preregistration commit check, after the corresponding draw and evidence have been committed; the ancestry check requires full Git history.
 
 ```sh
+PYTHON=python3.15 sh run.sh round ancestry --all
 PYTHON=python3.15 sh run.sh round verify --all
 sh run.sh inference primary --sample registered --backend reference
 sh run.sh inference second --sample validation --backend reference
@@ -85,7 +87,7 @@ The two-site simulator tracks private assessments, dances and stop signals at th
 
 ### Replay the swarm
 
-Use Python 3.14 or newer. No third-party dependencies or credentials are needed.
+Use Python 3.14 or 3.15. No third-party dependencies or credentials are needed.
 
 ```sh
 sh run.sh

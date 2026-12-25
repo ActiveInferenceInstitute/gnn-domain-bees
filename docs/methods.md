@@ -51,7 +51,7 @@ For the source check, set `GNN` to the standalone Generalized Notation Notation 
 
 The generic decision control specifies how likely a report is to repeat a previous message. It has no travel clock. The domain process instead couples report origins to lineages and lets access time change the opportunity to recruit. A shared variance fraction is a correlation parameter, so substituting it for a copying probability would change the model.
 
-Run `python3.13 scripts/model_study.py` to vary access to each cavity separately. Bookings are charged even when a quorum interrupts travel. Read the per-seed outcome arrays in `evidence/model-study.json` alongside the effort arrays. An advantage measured in unique better-site wins need not survive a fixed budget. The first block reuses all 64 earlier seeds. The second block uses separate draws. Both share the same physical and behavioral assumptions.
+Run `python3.15 scripts/model_study.py` to vary access to each cavity separately. Bookings are charged even when a quorum interrupts travel. Read the per-seed outcome arrays in `evidence/model-study.json` alongside the effort arrays. An advantage measured in unique better-site wins need not survive a fixed budget. The first block reuses all 64 earlier seeds. The second block uses separate draws. Both share the same physical and behavioral assumptions.
 
 ## Optional sensing and the domain experiment
 
