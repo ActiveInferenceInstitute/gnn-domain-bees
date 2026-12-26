@@ -47,11 +47,13 @@ The model uses two synthetic lineages, Gaussian noise, fixed travel and dwell ti
 
 For the source check, set `GNN` to the standalone Generalized Notation Notation checkout at `574a43ed25670d52e1e6c0a8418ab25cb2f47041`. Run `python3 -I bind.py "$GNN"` for the original v1 control and `python3 -I scripts/verify_model.py "$GNN"` for the new domain declaration. Each command authenticates the parser files against the repository pin before loading them. The domain record in `models/domain-reader.json` captures source digest, declared axes, parameter names and connection count. Parsing establishes the declared graph structure. Tests and independent calculations separately exercise the executable semantics.
 
+The linked study model records (`studies/primary/binding.json`, `studies/second/binding.json` and their matching `model.record.json` files) were produced with GNN reader commit `65363ceda82a1ee5e048e307bef96078de625829` (version 2026.12.12). This is a historical record-reader revision, not the current v6.0.0 repository pin `574a43ed25670d52e1e6c0a8418ab25cb2f47041`; its parser subset is not covered by `models/binding.json`. Because those records are frozen in both prospective protocols, re-parsing them under the current pin would change binding and model hashes and require a new dated protocol. They remain documented provenance records rather than first-class checks under the current pin.
+
 ## From a copied report to a delayed quorum
 
 The generic decision control specifies how likely a report is to repeat a previous message. It has no travel clock. The domain process instead couples report origins to lineages and lets access time change the opportunity to recruit. A shared variance fraction is a correlation parameter, so substituting it for a copying probability would change the model.
 
-Run `python3.13 scripts/model_study.py` to vary access to each cavity separately. Bookings are charged even when a quorum interrupts travel. Read the per-seed outcome arrays in `evidence/model-study.json` alongside the effort arrays. An advantage measured in unique better-site wins need not survive a fixed budget. The first block reuses all 64 earlier seeds. The second block uses separate draws. Both share the same physical and behavioral assumptions.
+Run `python3.15 scripts/model_study.py` to vary access to each cavity separately. Bookings are charged even when a quorum interrupts travel. Read the per-seed outcome arrays in `evidence/model-study.json` alongside the effort arrays. An advantage measured in unique better-site wins need not survive a fixed budget. The first block reuses all 64 earlier seeds. The second block uses separate draws. Both share the same physical and behavioral assumptions.
 
 ## Optional sensing and the domain experiment
 
