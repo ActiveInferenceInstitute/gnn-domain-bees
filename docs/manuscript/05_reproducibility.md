@@ -57,7 +57,11 @@ The separate comparison of experiments [@blackwell1953] prices a degraded report
 
 ## Replaying the paired studies
 
-The GNN graph binds parameters and routes observations; Python operators implement the dynamics, and the policy enforces timed access to future readings. A valid graph alone cannot establish that timing is correct. Run `sh run.sh full` to replay the controls and both studies. The identities in `formal/Paired.lean` have a separate Lean check. Implementation fidelity and empirical validity require additional evidence. The original paired studies, independent validation and prospective public replication have distinct draw records and are reported separately throughout the paper.
+The GNN graph binds parameters and routes observations to Python operators. Run `sh run.sh full` to replay the controls and both studies. In Study II the frozen replay passes all 30 delayed report pairs to each rule at once. The rules process the pairs in order. The episode digest identifies the entire sequence and cannot establish which reports were available at an earlier decision.
+
+Run `python3.15 examples/trace.py second` for a separate check of timing. At each interval the trace passes only the reports released so far, together with the retention and exploration settings, to each rule. It records both allocations and a digest of that shared history before reading the next pair. Changing a later report leaves those earlier entries unchanged. The original study records remain intact.
+
+The identities in `formal/Paired.lean` have a separate Lean check. Implementation fidelity and empirical validity require additional evidence. The original paired studies, independent validation and prospective public replication have distinct draw records and are reported separately throughout the paper.
 
 ## Posterior replay and independent comparison
 
