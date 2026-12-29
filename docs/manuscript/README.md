@@ -1,6 +1,6 @@
 # Rendering the manuscript
 
-[Read the paper](../../paper/gnn-domain-bees.pdf) · [Project](../../README.md) · [Reproduction notes](../release.md)
+[Archived preprint](../../paper/gnn-domain-bees.pdf) · [Project](../../README.md) · [Reproduction notes](../release.md)
 
 **Social evidence in honeybee nest choice and adaptive foraging**
 
@@ -31,7 +31,7 @@ sh run.sh paper
 
 The wrapper verifies the tree, registers the local project for rendering and rejects a conflicting registration. Use a fresh checkout to prevent older hydrated chapters from taking precedence. The build checks the committed evidence and regenerates the figures before composing the paper. Review any discrepancy at its source.
 
-Inspect `output/pdf/gnn-domain-bees_combined.pdf`, `output/offline.html` and the reports in `output/reports/`. The repository copy is `paper/gnn-domain-bees.pdf`. Check the PDF digest against the build record before updating the tracked copy.
+Inspect `output/pdf/gnn-domain-bees_combined.pdf`, `output/offline.html` and the reports in `output/reports/`. The files under `paper/` preserve the preprint identified in [its receipt](../../paper/receipt.json). The current [methods](02_methods.md) and [reproduction notes](05_reproducibility.md) clarify which reports the frozen replay receives and how the separate interval trace enforces timing. Check the fresh PDF and HTML digests against `output/reports/offline-edition.json` for the revision you built.
 
 ## Verify the cover and equation sequence
 

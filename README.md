@@ -1,6 +1,6 @@
 # Social evidence in honeybee nest choice and adaptive foraging
 
-[Read the paper](paper/gnn-domain-bees.pdf) · [Manuscript source](docs/manuscript/) · [Reproduce the work](docs/release.md) · [Evidence](evidence/) · [Contribute](docs/HANDOFF.md) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-bees/tree/main)
+[Archived preprint](paper/gnn-domain-bees.pdf) · [Manuscript source](docs/manuscript/) · [Reproduce the work](docs/release.md) · [Evidence](evidence/) · [Contribute](docs/HANDOFF.md) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-bees/tree/main)
 
 Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
 
@@ -22,9 +22,13 @@ Does recent nectar evidence improve allocation after the rewarding patch changes
 
 Discount older nectar returns when estimating current patch value. The score measures nectar units foregone per interval. Lower raw scores are better.
 
-[Design](studies/second/discussion.md) · [GNN model](studies/second/model.gnn.md) · [Operators](studies/second/operators.py) · [Settings](settings/second.json) · [Earlier results](evidence/second.json) · [Validation results](evidence/validation-second.json)
+[Design](studies/second/discussion.md) · [GNN model](studies/second/model.gnn.md) · [Interval policy](docs/api/second.md) · [Frozen operators](studies/second/operators.py) · [Settings](settings/second.json) · [Earlier results](evidence/second.json) · [Validation results](evidence/validation-second.json)
 
-Both studies use paired synthetic worlds. Keep their units separate. Each policy acts on the observations it can access by the decision deadline. The evaluator can use hidden states when scoring those choices. A tied score can arise even when the actions differ.
+Run `python3.15 examples/trace.py second` to inspect each allocation. At tick zero both patches receive equal shares. At tick `t` the policy can use returns from samples taken through `t - 1`. Each interval records the digest of the observations released so far.
+
+The [updated methods](docs/manuscript/02_methods.md) clarify the timing claim in the archived preprint. The frozen second-study runners pass the complete episode to the reference rules, which process returns in order. Their single observation digest covers the episode and cannot establish what was available at an earlier deadline. The [interval trace](examples/README.md) enforces that boundary separately and leaves the registered records unchanged.
+
+Both studies use paired synthetic worlds. Keep their units separate. The evaluator can use hidden states when scoring those choices. A tied score can arise even when the actions differ.
 
 [Research context](studies/synthesis.md) · [Formal assumptions](formal/README.md) · [Shared methods](https://github.com/ActiveInferenceInstitute/gnn-research) · [Independent checks](https://github.com/ActiveInferenceInstitute/gnn-benchmarks)
 
