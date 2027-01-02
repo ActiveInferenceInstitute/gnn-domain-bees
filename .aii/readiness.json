@@ -1,4 +1,8 @@
 {
+  "baseline": {
+    "commit": "3459209bafb91598a63f3fd0c9751365f922a91e",
+    "measured_at": "2027-01-01"
+  },
   "default_branch": "main",
   "repo": "ActiveInferenceInstitute/gnn-domain-bees",
   "schema": "aii-readiness/v1",
